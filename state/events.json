@@ -1,110 +1,5 @@
 [
   {
-    "title": "Hong Kong Becomes First Banking Regulator to Require Identity Credentials for AI Agents",
-    "event_key": "hkma-project-sage-agentic-finance-kya-2026",
-    "ts": "2026-11-09T03:54:32.149391+00:00"
-  },
-  {
-    "title": "智能体终端进网管理新规落地，OTA现网升级须经专家评估后推送",
-    "event_key": "miit-agent-terminal-network-access-notice-2026",
-    "ts": "2026-11-09T03:54:32.149393+00:00"
-  },
-  {
-    "title": "给AI手机、平板等“立规矩”！工信部发布智能体终端重磅新规",
-    "event_key": "miit-agent-terminal-network-access-notice-2026",
-    "ts": "2026-11-09T03:54:32.149394+00:00"
-  },
-  {
-    "title": "Government developing common oversight system to track AI agents and manage risks",
-    "event_key": "singapore-govharness-agentic-ai-oversight-2026",
-    "ts": "2026-11-09T03:54:32.149395+00:00"
-  },
-  {
-    "title": "'Who answers for AI agents?' Singapore working on safeguards as adoption grows, says Jasmin Lau",
-    "event_key": "singapore-govharness-agentic-ai-oversight-2026",
-    "ts": "2026-11-09T03:54:32.149396+00:00"
-  },
-  {
-    "title": "Why a new report on Anthropic automating AI development is alarming researchers",
-    "event_key": "metr-anthropic-ai-rd-acceleration-report-2026",
-    "ts": "2026-11-09T03:54:32.149397+00:00"
-  },
-  {
-    "title": "Europe, Japan, and South Korea Propose Global AI Standards Body Modeled on 5G, Without US or China",
-    "event_key": "etsi-ttc-tta-aipp-global-ai-standards-body-2026",
-    "ts": "2026-11-09T03:54:32.149398+00:00"
-  },
-  {
-    "title": "US AI safety center staff now report informally to the White House, AP says",
-    "event_key": "us-caissi-staff-report-white-house-2026",
-    "ts": "2026-11-09T03:54:32.149400+00:00"
-  },
-  {
-    "title": "NIST发布超级智能安全事件管理报告，提出完善人工智能安全响应机制",
-    "event_key": "nist-si-incident-management-workshop-report-ir8621-2026",
-    "ts": "2026-11-09T03:54:32.149401+00:00"
-  },
-  {
-    "title": "The US let Nvidia sell chips to an empty office in China",
-    "event_key": "nvidia-h200-china-export-approval-empty-office-2026",
-    "ts": "2026-11-09T03:54:32.149402+00:00"
-  },
-  {
-    "title": "AI Text Watermarking May Not Be Able to Meet the E.U.’s New Rules",
-    "event_key": "openai-textgrain-watermark-eu-ai-act-2026",
-    "ts": "2026-11-09T03:54:32.149403+00:00"
-  },
-  {
-    "title": "Cabinet sets out AI plan, seeks partners beyond US and China",
-    "event_key": "netherlands-ai-vision-letter-2026",
-    "ts": "2026-11-09T03:54:32.149404+00:00"
-  },
-  {
-    "title": "Germany ties AI safety institute to Canada as Merz urges speed",
-    "event_key": "netherlands-ai-vision-letter-2026",
-    "ts": "2026-11-09T03:54:32.149405+00:00"
-  },
-  {
-    "title": "AI电商合规治理与消费环境共建行动在浙江启动",
-    "event_key": "china-ai-ecommerce-compliance-standards-zhejiang-2026",
-    "ts": "2026-11-09T03:54:32.149406+00:00"
-  },
-  {
-    "title": "Singapore is considering tightening regulations on high-risk AI.",
-    "event_key": "singapore-high-risk-ai-regulation-tightening-2026",
-    "ts": "2026-11-09T03:54:32.149407+00:00"
-  },
-  {
-    "title": "IT (Intermediary Guidelines) Amendment Rules, 2026: Deepfake Labelling and Synthetic Content Regulation - IMPRI Impact and Policy Research Institute",
-    "event_key": "india-it-intermediary-amendment-deepfake-2026",
-    "ts": "2026-11-09T03:54:32.149408+00:00"
-  },
-  {
-    "title": "What the New AI Training Opt-Out Really Means",
-    "event_key": "ietf-aipref-policy-token-draft-2026",
-    "ts": "2026-11-09T03:54:32.149409+00:00"
-  },
-  {
-    "title": "FDA’s AI in Early Phase Clinical Trials RFI: An Opportunity to Help Set the Rules of the Road",
-    "event_key": "fda-ai-early-phase-clinical-trials-rfi-2026",
-    "ts": "2026-11-09T03:54:32.149410+00:00"
-  },
-  {
-    "title": "Centre’s AI regulation consultation paper nearly ready, say sources",
-    "event_key": "india-ai-regulation-consultation-paper-2026",
-    "ts": "2026-11-09T03:54:32.149411+00:00"
-  },
-  {
-    "title": "AI governance gap widens for Hong Kong insurance market",
-    "event_key": "hong-kong-ia-ai-governance-framework-2026",
-    "ts": "2026-11-09T03:54:32.149412+00:00"
-  },
-  {
-    "title": "OpenAI restricts weapons information for teens",
-    "event_key": "openai-teen-weapons-restriction-safety-report-2026",
-    "ts": "2026-11-09T03:54:32.149413+00:00"
-  },
-  {
     "title": "算力造“数据”：思朗科技与国家新材料大数据中心再度携手，推动数据成果转化",
     "event_key": "sinan-materials-big-data-center-electrolyte-dataset-2026",
     "ts": "2026-11-11T04:00:02.395223+00:00"
@@ -1243,5 +1138,125 @@
     "title": "安顿获批二类医疗器械注册证，涉腕式血氧仪、可穿戴心电仪两款产品",
     "event_key": "andun-wearable-medical-device-cert-2026",
     "ts": "2026-11-29T04:53:55.005400+00:00"
+  },
+  {
+    "title": "国家数据局就《关于完善数据规则 赋能人工智能创新发展的若干意见》公开征求意见",
+    "event_key": "china-nda-data-rules-ai-innovation-draft-2026",
+    "ts": "2026-11-30T05:28:16.302422+00:00"
+  },
+  {
+    "title": "This California GOA report may shape frontier AI safety nationwide. Here are 5 big takeaways",
+    "event_key": "california-goa-frontier-ai-safety-report-2026",
+    "ts": "2026-11-30T05:28:16.302425+00:00"
+  },
+  {
+    "title": "Rep. Ted Lieu Carries an AI Kill Switch Bill Into House Democratic Leadership",
+    "event_key": "california-goa-frontier-ai-safety-report-2026",
+    "ts": "2026-11-30T05:28:16.302428+00:00"
+  },
+  {
+    "title": "AI committee in Australia presents 46 recommendations for AI governance",
+    "event_key": "australia-jscai-46-recommendations-2026",
+    "ts": "2026-11-30T05:28:16.302430+00:00"
+  },
+  {
+    "title": "Landmark AI report says Australia needs mandatory incident reporting, licensing framework and safeguards",
+    "event_key": "australia-jscai-46-recommendations-2026",
+    "ts": "2026-11-30T05:28:16.302432+00:00"
+  },
+  {
+    "title": "Tech giants face audits and disclosure under AI safety blueprint",
+    "event_key": "australia-jscai-46-recommendations-2026",
+    "ts": "2026-11-30T05:28:16.302434+00:00"
+  },
+  {
+    "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+    "event_key": "triplay-rl-safety-alignment-acl-2026",
+    "ts": "2026-11-30T05:28:16.302436+00:00"
+  },
+  {
+    "title": "Accountability By Design: TRAI Proposes A New AI Governance Framework For Telecom Operators",
+    "event_key": "india-trai-ai-governance-draft-guidelines-2026",
+    "ts": "2026-11-30T05:28:16.302439+00:00"
+  },
+  {
+    "title": "从参与到主导 中国人工智能标准成体系出海",
+    "event_key": "samr-ai-international-standards-press-conference-2026",
+    "ts": "2026-11-30T05:28:16.302441+00:00"
+  },
+  {
+    "title": "我国牵头研制 29 项人工智能基础共性国际标准",
+    "event_key": "samr-ai-international-standards-press-conference-2026",
+    "ts": "2026-11-30T05:28:16.302443+00:00"
+  },
+  {
+    "title": "市场监管总局牵头制定78项人工智能国际标准 内容涉及“深度伪造”等共性风险",
+    "event_key": "samr-ai-international-standards-press-conference-2026",
+    "ts": "2026-11-30T05:28:16.302445+00:00"
+  },
+  {
+    "title": "市场监管总局：我国牵头制定的人工智能数据质量国际标准被欧盟采纳",
+    "event_key": "samr-ai-international-standards-press-conference-2026",
+    "ts": "2026-11-30T05:28:16.302447+00:00"
+  },
+  {
+    "title": "中国牵头推动全球首个生成式人工智能治理国际标准提案",
+    "event_key": "samr-ai-international-standards-press-conference-2026",
+    "ts": "2026-11-30T05:28:16.302448+00:00"
+  },
+  {
+    "title": "全球首发！中国构筑生成式AI全球治理新标准",
+    "event_key": "samr-ai-international-standards-press-conference-2026",
+    "ts": "2026-11-30T05:28:16.302450+00:00"
+  },
+  {
+    "title": "UK AISI Tests 55+ AI Models, Warns of Breach Risk [2026]",
+    "event_key": "uk-aisi-prerelease-testing-gemini4-argon-2026",
+    "ts": "2026-11-30T05:28:16.302452+00:00"
+  },
+  {
+    "title": "UK Police Facial Recognition Legal Framework 2026",
+    "event_key": "uk-home-office-facial-recognition-statutory-framework-2026",
+    "ts": "2026-11-30T05:28:16.302454+00:00"
+  },
+  {
+    "title": "2项医生助手标准来了！《医疗健康行业智能体通用技术要求》上新_医疗人工智能",
+    "event_key": "china-medical-agent-doctor-assistant-standards-2026",
+    "ts": "2026-11-30T05:28:16.302455+00:00"
+  },
+  {
+    "title": "US AI Safety Center Staff Asked to Report to the White House",
+    "event_key": "us-caissi-staff-report-white-house-2026",
+    "ts": "2026-11-30T05:28:16.302457+00:00"
+  },
+  {
+    "title": "EU AI Board will elect its chair for two years under new rules",
+    "event_key": "eu-ai-board-rules-of-procedure-chair-election-2026",
+    "ts": "2026-11-30T05:28:16.302459+00:00"
+  },
+  {
+    "title": "New York bans AI chatbot toys",
+    "event_key": "new-york-ai-chatbot-toys-ban-2026",
+    "ts": "2026-11-30T05:28:16.302461+00:00"
+  },
+  {
+    "title": "网络安全技术 生成式人工智能服务 安全基本要求",
+    "event_key": "china-gb-t-45654-2025-genai-security-baseline",
+    "ts": "2026-11-30T05:28:16.302463+00:00"
+  },
+  {
+    "title": "上海主攻国内产业优势赛道，聚力打造人工智能国际标准新高地",
+    "event_key": "shanghai-ai-international-standards-hub-2026",
+    "ts": "2026-11-30T05:28:16.302465+00:00"
+  },
+  {
+    "title": "Tracking the changing global AI regulatory landscape - Bird & Bird",
+    "event_key": "global-ai-regulatory-tracker-birdbird-2026",
+    "ts": "2026-11-30T05:28:16.302467+00:00"
+  },
+  {
+    "title": "FROM THE NOVEMBER ISSUE: Singapore backs AI-signed contracts, but liability is still open",
+    "event_key": "singapore-ai-agent-contract-liability-gap-2026",
+    "ts": "2026-11-30T05:28:16.302469+00:00"
   }
 ]
