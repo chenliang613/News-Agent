@@ -1,210 +1,5 @@
 [
   {
-    "title": "算力造“数据”：思朗科技与国家新材料大数据中心再度携手，推动数据成果转化",
-    "event_key": "sinan-materials-big-data-center-electrolyte-dataset-2026",
-    "ts": "2026-11-11T04:00:02.395223+00:00"
-  },
-  {
-    "title": "Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context",
-    "event_key": "nvidia-nemotron-personas-finance-japan-2026",
-    "ts": "2026-11-11T04:00:02.395227+00:00"
-  },
-  {
-    "title": "Copyright and Artificial Intelligence, Part 3: Generative AI Training Pre-Publication Version",
-    "event_key": "us-copyright-office-genai-training-report-part3-2026",
-    "ts": "2026-11-11T04:00:02.395229+00:00"
-  },
-  {
-    "title": "福州数联网第三批典型应用场景集中发布_社会纵横",
-    "event_key": "fuzhou-data-network-third-batch-scenarios-2026",
-    "ts": "2026-11-11T04:00:02.395231+00:00"
-  },
-  {
-    "title": "陈荣辉履新后首次亮相乌镇，透露国家数据集团的数据治理方向",
-    "event_key": "china-national-data-group-chen-ronghui-wuzhen-2026",
-    "ts": "2026-11-11T04:00:02.395233+00:00"
-  },
-  {
-    "title": "COPYRIGHT NEWS—European Advocate General: AI training can fall within copyright exception",
-    "event_key": "eu-cjeu-ag-opinion-ai-training-copyright-c250-25-2026",
-    "ts": "2026-11-11T04:00:02.395235+00:00"
-  },
-  {
-    "title": "Norway’s 26,000 MW Queue: 75% Data Centers [2026]",
-    "event_key": "norway-statnett-data-center-grid-queue-suspension-2026",
-    "ts": "2026-11-11T04:00:02.395237+00:00"
-  },
-  {
-    "title": "Authorities tighten restrictions on data centres amid AI boom",
-    "event_key": "norway-statnett-data-center-grid-queue-suspension-2026",
-    "ts": "2026-11-11T04:00:02.395241+00:00"
-  },
-  {
-    "title": "Implementation Plan for the Initiative to Promote the Construction of High-Quality Industrial Datasets",
-    "event_key": "china-high-quality-industrial-datasets-plan-2026",
-    "ts": "2026-11-11T04:00:02.395243+00:00"
-  },
-  {
-    "title": "数据要素“十五五”开局：栾婕讲了五方面，哪件才是“十五五”数据要素的真正重头戏？",
-    "event_key": "china-ndb-15th-five-year-data-elements-five-tasks-2026",
-    "ts": "2026-11-11T04:00:02.395246+00:00"
-  },
-  {
-    "title": "AI 데이터센터 확장에 제동 거는 각국…한국은 규제 완화로 투자 촉진",
-    "event_key": "global-ai-datacenter-regulation-korea-2026",
-    "ts": "2026-11-11T04:00:02.395248+00:00"
-  },
-  {
-    "title": "코트라, AI 데이터센터 해외투자 유치 나선다…전력·인허가 지원",
-    "event_key": "global-ai-datacenter-regulation-korea-2026",
-    "ts": "2026-11-11T04:00:02.395250+00:00"
-  },
-  {
-    "title": "米国の主要データセンター市場にみるAI時代の総合インフラ競争",
-    "event_key": "us-datacenter-infrastructure-competition-jetro-2026",
-    "ts": "2026-11-11T04:00:02.395252+00:00"
-  },
-  {
-    "title": "Publicly accessible personal data under the DPDP Act: AI training and other public-source data uses",
-    "event_key": "india-dpdp-public-data-ai-training-nasscom-2026",
-    "ts": "2026-11-11T04:00:02.395254+00:00"
-  },
-  {
-    "title": "What a training data license grants: full report | Rillor",
-    "event_key": "training-data-license-grant-report-rillor-2026",
-    "ts": "2026-11-11T04:00:02.395256+00:00"
-  },
-  {
-    "title": "US law professors urge court to reject blanket fair-use exemption for AI training",
-    "event_key": "us-law-professors-openai-fair-use-brief-2026",
-    "ts": "2026-11-11T04:00:02.395258+00:00"
-  },
-  {
-    "title": "达卯科技与浦东环保能源战略合作，黎明智算中心算电协同平台启动",
-    "event_key": "damao-pudong-liming-aidc-power-compute-platform-2026",
-    "ts": "2026-11-11T04:00:02.395260+00:00"
-  },
-  {
-    "title": "Anthropic's $1.5b copyright lawsuit settlement approved",
-    "event_key": "anthropic-1-5b-authors-settlement-approval-2026",
-    "ts": "2026-11-11T04:00:02.395262+00:00"
-  },
-  {
-    "title": "Digital Rulebook: Simplification of EU data protection and cyber rules",
-    "event_key": "eu-digital-omnibus-council-gdpr-simplification-2026",
-    "ts": "2026-11-11T04:00:02.395264+00:00"
-  },
-  {
-    "title": "Blue blowout: What’s next for AI, data centers after Democrats’ big wins - apg-wi.com",
-    "event_key": "us-midterms-data-center-moratorium-impact-2026",
-    "ts": "2026-11-11T04:00:02.395266+00:00"
-  },
-  {
-    "title": "Democratic victories cloud outlook for AI data center rollout",
-    "event_key": "us-midterms-data-center-moratorium-impact-2026",
-    "ts": "2026-11-11T04:00:02.395268+00:00"
-  },
-  {
-    "title": "How Natera designed an agentic AI system for lab ops with Amazon Bedrock AgentCore",
-    "event_key": "natera-swarm-agentcore-lab-ops-2026",
-    "ts": "2026-11-13T04:24:36.055678+00:00"
-  },
-  {
-    "title": "How DXC Technology built a multi-model AI substrate on Amazon Bedrock",
-    "event_key": "dxc-oasis-bedrock-multi-model-substrate-2026",
-    "ts": "2026-11-13T04:24:36.055682+00:00"
-  },
-  {
-    "title": "AI-powered public healthcare platform cuts referral form processing time from 10 minutes to 10 seconds - MoneyToday",
-    "event_key": "korea-public-healthcare-ai-highway-2026",
-    "ts": "2026-11-13T04:24:36.055684+00:00"
-  },
-  {
-    "title": "金融AI起战事！WorkBuddy“入职”超250家金融机构，算力投入迎来ROI大考",
-    "event_key": "tencent-workbuddy-finance-250-institutions-2026",
-    "ts": "2026-11-13T04:24:36.055686+00:00"
-  },
-  {
-    "title": "Autonomous treasury agents: How Trovata built an AI-native solution on Amazon Bedrock and AgentCore",
-    "event_key": "trovata-autonomous-treasury-agents-bedrock-2026",
-    "ts": "2026-11-13T04:24:36.055688+00:00"
-  },
-  {
-    "title": "华为在香港发布Fintelligent AI解决方案，助力金融业持续构建和演进企业级AI能力 - 华为企业业务",
-    "event_key": "huawei-fintelligent-ai-hongkong-finance-2026",
-    "ts": "2026-11-13T04:24:36.055690+00:00"
-  },
-  {
-    "title": "从造米其林轮胎到卫星、机器人，AI正在闵行工厂里“上岗”",
-    "event_key": "shanghai-minhang-ai-factory-deployment-2026",
-    "ts": "2026-11-13T04:24:36.055692+00:00"
-  },
-  {
-    "title": "“双十一”机器人在物流仓“埋头苦干”：昆腾动力开启具身智能规模化获客与交付阶段",
-    "event_key": "quantum-dynamics-logistics-embodied-robot-5000-orders-2026",
-    "ts": "2026-11-13T04:24:36.055694+00:00"
-  },
-  {
-    "title": "Growth Digital case study",
-    "event_key": "growth-digital-google-cloud-159-agents-2026",
-    "ts": "2026-11-13T04:24:36.055696+00:00"
-  },
-  {
-    "title": "刚刚，豆包工作官宣接入 Kimi、DeepSeek，AI 模型自由来了",
-    "event_key": "doubao-work-third-party-models-kimi-deepseek-2026",
-    "ts": "2026-11-13T04:24:36.055698+00:00"
-  },
-  {
-    "title": "中国经济看“新”丨智能体加速落地，“数字员工”走进千行百业",
-    "event_key": "china-agent-digital-employee-rollout-2026",
-    "ts": "2026-11-13T04:24:36.055700+00:00"
-  },
-  {
-    "title": "数智赋能 产业向新 AI乘风起 制造向新行——人工智能重塑邯郸制造新优势",
-    "event_key": "handan-ai-manufacturing-industry-brain-2026",
-    "ts": "2026-11-13T04:24:36.055702+00:00"
-  },
-  {
-    "title": "Optimizing cost per task and proving agent ROI on Amazon Bedrock",
-    "event_key": "aws-bedrock-cost-per-task-agent-roi-2026",
-    "ts": "2026-11-13T04:24:36.055704+00:00"
-  },
-  {
-    "title": "IBM and Microsoft Launch Agentic AI Platform for Enterprise Deployments",
-    "event_key": "ibm-microsoft-imagine-enterprise-agent-platform-2026",
-    "ts": "2026-11-13T04:24:36.055706+00:00"
-  },
-  {
-    "title": "Perplexity Launches Teammates AI Agents To Manage Complex Projects And Automate Ongoing Business Workflows",
-    "event_key": "perplexity-teammates-agents-launch-2026",
-    "ts": "2026-11-13T04:24:36.055707+00:00"
-  },
-  {
-    "title": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
-    "event_key": "nectar-creator-agent-launch-2026",
-    "ts": "2026-11-13T04:24:36.055709+00:00"
-  },
-  {
-    "title": "150+模型服务上线，星环科技Sophon LLMOps助力招商证券AI平台升级",
-    "event_key": "zhaoshang-securities-sophon-llmops-150-models-2026",
-    "ts": "2026-11-13T04:24:36.055711+00:00"
-  },
-  {
-    "title": "64% of CIOs Are Scaling AI, but Only 7% Have Optimized It: Microsoft, Google, AWS and IBM Face Enterprise ROI Test",
-    "event_key": "accenture-cio-pulse-ai-scaling-roi-2026",
-    "ts": "2026-11-13T04:24:36.055713+00:00"
-  },
-  {
-    "title": "华西医院·华为共建联合创新实验室：AI如何赋能更深、更广的医疗业务场景",
-    "event_key": "west-china-hospital-huawei-haip-lab-2026",
-    "ts": "2026-11-13T04:24:36.055715+00:00"
-  },
-  {
-    "title": "AI出海下一站，从技术输出走向经营落地",
-    "event_key": "tencent-cloud-ai-overseas-enterprise-2026",
-    "ts": "2026-11-13T04:24:36.055717+00:00"
-  },
-  {
     "title": "豆包座舱风卷车圈，合作车型+1，首次触及芯片",
     "event_key": "shenlong-volcengine-doubao-cockpit-soc-2026",
     "ts": "2026-11-15T04:04:42.988288+00:00"
@@ -1258,5 +1053,105 @@
     "title": "FROM THE NOVEMBER ISSUE: Singapore backs AI-signed contracts, but liability is still open",
     "event_key": "singapore-ai-agent-contract-liability-gap-2026",
     "ts": "2026-11-30T05:28:16.302469+00:00"
+  },
+  {
+    "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+    "event_key": "doubao-work-ai-colleague-feishu-launch-2026",
+    "ts": "2026-12-04T12:20:48.407940+00:00"
+  },
+  {
+    "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
+    "event_key": "doubao-work-ai-colleague-feishu-launch-2026",
+    "ts": "2026-12-04T12:20:48.407943+00:00"
+  },
+  {
+    "title": "航空工业打磨领域迎来“AI工匠”_中国经济网——国家经济门户",
+    "event_key": "aviation-polishing-industrial-agent-zhuizhi-2026",
+    "ts": "2026-12-04T12:20:48.407945+00:00"
+  },
+  {
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "event_key": "openai-salesforce-partnership-expansion-2026",
+    "ts": "2026-12-04T12:20:48.407947+00:00"
+  },
+  {
+    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+    "event_key": "jio-accenture-enterprise-ai-jv-2026",
+    "ts": "2026-12-04T12:20:48.407949+00:00"
+  },
+  {
+    "title": "邮储银行AI治理纳入董事会层面，Token日消耗超1000亿、远超预期",
+    "event_key": "psbc-ai-governance-board-token-100b-2026",
+    "ts": "2026-12-04T12:20:48.407951+00:00"
+  },
+  {
+    "title": "Walmart AI in Grocery: Sparky, Agents and Retail Media",
+    "event_key": "walmart-sparky-agent-gateway-q3-fy27-2026",
+    "ts": "2026-12-04T12:20:48.407953+00:00"
+  },
+  {
+    "title": "民生银行智能体的攻与守：交予每个人，同时要做“体检”和发“工牌”",
+    "event_key": "minsheng-bank-agent-identity-permission-2026",
+    "ts": "2026-12-04T12:20:48.407955+00:00"
+  },
+  {
+    "title": "本地生活商家拥抱AI：从单点试跑，到经营全链路应用",
+    "event_key": "meituan-miaoshou-local-life-ai-agent-2026",
+    "ts": "2026-12-04T12:20:48.407958+00:00"
+  },
+  {
+    "title": "来，听一听南京“政府数字员工”怎样年终述职！",
+    "event_key": "nanjing-government-digital-employee-roadshow-2026",
+    "ts": "2026-12-04T12:20:48.407960+00:00"
+  },
+  {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "event_key": "intuit-openai-nightfalcon-security-agent-2026",
+    "ts": "2026-12-04T12:20:48.407961+00:00"
+  },
+  {
+    "title": "阿里在县级医院免费部署主动脉预警AI 已筛查9.3万人次",
+    "event_key": "alibaba-aorta-ai-county-hospital-screening-2026",
+    "ts": "2026-12-04T12:20:48.407963+00:00"
+  },
+  {
+    "title": "Indosat deploys agentic AI and digital twins across 55,000 network sites",
+    "event_key": "indosat-agentic-ai-digital-twin-55000-sites-2026",
+    "ts": "2026-12-04T12:20:48.407965+00:00"
+  },
+  {
+    "title": "踏歌智行赵斌：矿区无人驾驶部署量近千台，单矿部署量近400台",
+    "event_key": "tage-zhixing-mining-autonomous-truck-deployment-2026",
+    "ts": "2026-12-04T12:20:48.407966+00:00"
+  },
+  {
+    "title": "政务交通能源数字人智能体落地，从知识库搭建到私有化部署全覆盖",
+    "event_key": "shiyou-bota-digital-human-agent-deployment-2026",
+    "ts": "2026-12-04T12:20:48.407968+00:00"
+  },
+  {
+    "title": "LoanPro to Show AWS re:Invent Crowd an AI Agent That Lets Past-Due Borrowers Choose a Hardship Plan and Pay in One Chat",
+    "event_key": "loanpro-agentcore-payments-hardship-agent-2026",
+    "ts": "2026-12-04T12:20:48.407970+00:00"
+  },
+  {
+    "title": "【IC风云榜候选企业79】芯华章：以智能体驱动EDA平台筑牢国产验证底座，加速芯片设计效率跃升",
+    "event_key": "x-epic-eda-agent-verification-deployment-2026",
+    "ts": "2026-12-04T12:20:48.407972+00:00"
+  },
+  {
+    "title": "与国外AI厂商打造金融专用大模型，KakaoBank明确加大AI投入",
+    "event_key": "kakaobank-mistral-finance-llm-2026",
+    "ts": "2026-12-04T12:20:48.407973+00:00"
+  },
+  {
+    "title": "AI客服承诺千元赠品未兑现，商家以“AI说了不算”回应引发电商售后责任争议",
+    "event_key": "douyin-ai-customer-service-promise-dispute-2026",
+    "ts": "2026-12-04T12:20:48.407975+00:00"
+  },
+  {
+    "title": "Momentic builds software tests that adapt as products change",
+    "event_key": "momentic-ai-qa-agent-self-maintaining-tests-2026",
+    "ts": "2026-12-04T12:20:48.407977+00:00"
   }
 ]
