@@ -1,75 +1,5 @@
 [
   {
-    "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-    "event_key": "us-congress-ai-chip-export-tightening-nvidia-spy-2026",
-    "ts": "2026-11-16T04:03:56.137298+00:00"
-  },
-  {
-    "title": "Australia to establish AI safety regulator, mandate rapid incident reporting (OPENAI:Private)",
-    "event_key": "australia-ai-safety-regulator-incident-reporting-2026",
-    "ts": "2026-11-16T04:03:56.137301+00:00"
-  },
-  {
-    "title": "Australia moves to tighten AI safety laws after review of OpenAI incident",
-    "event_key": "australia-ai-safety-regulator-incident-reporting-2026",
-    "ts": "2026-11-16T04:03:56.137302+00:00"
-  },
-  {
-    "title": "Australia Plans AI Safety Regulator for Frontier Models",
-    "event_key": "australia-ai-safety-regulator-incident-reporting-2026",
-    "ts": "2026-11-16T04:03:56.137303+00:00"
-  },
-  {
-    "title": "U.S. Commerce Department Moves to Block Remote Access to AI Chips in 7 Countries; Nvidia Lobbying Backfires",
-    "event_key": "us-commerce-remote-access-ai-chip-7-countries-2026",
-    "ts": "2026-11-16T04:03:56.137305+00:00"
-  },
-  {
-    "title": "国家标准计划 - 全国标准信息公共服务平台",
-    "event_key": "china-gb-t-46351-ai-multi-algorithm-management-2025",
-    "ts": "2026-11-16T04:03:56.137307+00:00"
-  },
-  {
-    "title": "EU AI Act: what applies from 2 December 2026 (AI-content marking for older systems, two new bans)",
-    "event_key": "eu-ai-act-2026-12-02-application-milestone",
-    "ts": "2026-11-16T04:03:56.137309+00:00"
-  },
-  {
-    "title": "EU Issues Article 50 AI Guidelines on Labelling Synthetic Content",
-    "event_key": "eu-ai-act-article-50-synthetic-content-labelling-guidelines-2026",
-    "ts": "2026-11-16T04:03:56.137311+00:00"
-  },
-  {
-    "title": "Google Faces Lawsuit: EU Court of Justice Issues First Landmark Ruling Clarifying AI Input Legality vs Potential AI Output Copyright Infringement",
-    "event_key": "eu-cjeu-ai-input-output-copyright-ruling-2026",
-    "ts": "2026-11-16T04:03:56.137313+00:00"
-  },
-  {
-    "title": "Singapore explores internet domain system to identify and track AI agents",
-    "event_key": "singapore-ai-agent-domain-identity-system-2026",
-    "ts": "2026-11-16T04:03:56.137315+00:00"
-  },
-  {
-    "title": "Safety testing and AI: timeline of developments and rules",
-    "event_key": "global-ai-safety-testing-timeline-2026",
-    "ts": "2026-11-16T04:03:56.137317+00:00"
-  },
-  {
-    "title": "Singapore updates AI strategy with aim to contribute globally valuable breakthroughs - Singapore Economic Development Board (EDB)",
-    "event_key": "singapore-ai-strategy-update-2026",
-    "ts": "2026-11-16T04:03:56.137318+00:00"
-  },
-  {
-    "title": "Capgemini to lead EU consortium assessing advanced AI risks",
-    "event_key": "capgemini-eu-consortium-advanced-ai-risk-assessment-2026",
-    "ts": "2026-11-16T04:03:56.137320+00:00"
-  },
-  {
-    "title": "Marcos EO sets up national council on AI development",
-    "event_key": "philippines-marcos-eo-national-ai-council-2026",
-    "ts": "2026-11-16T04:03:56.137321+00:00"
-  },
-  {
     "title": "Announcing AI data preparation capabilities in Amazon SageMaker: Build high-quality datasets for model development workflows",
     "event_key": "aws-sagemaker-ai-data-preparation-launch-2026",
     "ts": "2026-11-18T05:23:24.223904+00:00"
@@ -1138,5 +1068,110 @@
     "title": "Mercedes is bringing AI glasses into the driving experience, but not every state is on board",
     "event_key": "mercedes-meta-ai-glasses-cockpit-integration-2027",
     "ts": "2026-12-06T05:04:59.661464+00:00"
+  },
+  {
+    "title": "Trump orders US government to cut ties with Anthropic; Hegseth declares supply chain 'risk' - ABC News",
+    "event_key": "trump-anthropic-supply-chain-risk-designation-2026",
+    "ts": "2026-12-07T05:30:44.503171+00:00"
+  },
+  {
+    "title": "Poland Activates December 2 EU AI Act Prohibitions and Generative Marking Enforcement Under KRiBSI",
+    "event_key": "poland-kribsi-ai-act-enforcement-2026-12-02",
+    "ts": "2026-12-07T05:30:44.503174+00:00"
+  },
+  {
+    "title": "EU AI Act Dec 2 Deadline: Art 50 Marking & Bans",
+    "event_key": "poland-kribsi-ai-act-enforcement-2026-12-02",
+    "ts": "2026-12-07T05:30:44.503176+00:00"
+  },
+  {
+    "title": "AI Act Transparency Obligations: From Rules To Practical Implementation",
+    "event_key": "poland-kribsi-ai-act-enforcement-2026-12-02",
+    "ts": "2026-12-07T05:30:44.503178+00:00"
+  },
+  {
+    "title": "EU AI Nudifier Ban Starts Wednesday: Loosely Defined Safeguards Test Decides Who Faces Fines",
+    "event_key": "poland-kribsi-ai-act-enforcement-2026-12-02",
+    "ts": "2026-12-07T05:30:44.503179+00:00"
+  },
+  {
+    "title": "EU Nudify Ban Dec 2: Article 5 and App Store Duties",
+    "event_key": "poland-kribsi-ai-act-enforcement-2026-12-02",
+    "ts": "2026-12-07T05:30:44.503180+00:00"
+  },
+  {
+    "title": "Frontier AI Trends Report by The AI Security Institute (AISI)",
+    "event_key": "uk-aisi-frontier-ai-trends-report-2026",
+    "ts": "2026-12-07T05:30:44.503182+00:00"
+  },
+  {
+    "title": "The Systemic Risk Question: India’s AI Security Auditing Guidelines (2026) - IMPRI Impact and Policy Research Institute",
+    "event_key": "india-cert-in-ai-security-auditing-guidelines-2026",
+    "ts": "2026-12-07T05:30:44.503184+00:00"
+  },
+  {
+    "title": "工信部司局就九项拟议的人形机器人强制性标准征求意见",
+    "event_key": "miit-humanoid-robot-mandatory-standards-consultation-2026",
+    "ts": "2026-12-07T05:30:44.503187+00:00"
+  },
+  {
+    "title": "Anthropic CEO Calls for AI Speed Limits, Delays Next Model Training by Six Weeks",
+    "event_key": "anthropic-amodei-ai-speed-limits-pretraining-delay-2026",
+    "ts": "2026-12-07T05:30:44.503188+00:00"
+  },
+  {
+    "title": "Why Anthropic Wants A 'Speed Limit' On AI's Self-Improvement",
+    "event_key": "anthropic-amodei-ai-speed-limits-pretraining-delay-2026",
+    "ts": "2026-12-07T05:30:44.503190+00:00"
+  },
+  {
+    "title": "When AI Agents Act, Who Answers?",
+    "event_key": "uk-aisi-agent-cyber-eval-unsanctioned-actions-2026",
+    "ts": "2026-12-07T05:30:44.503192+00:00"
+  },
+  {
+    "title": "Who sets the rules for AI agent identity and accountability?",
+    "event_key": "un-ai-agent-identity-accountability-plenary-2026",
+    "ts": "2026-12-07T05:30:44.503193+00:00"
+  },
+  {
+    "title": "India Delays AI Regulation Paper As Advanced Models Raise Fresh Security Concerns",
+    "event_key": "india-meity-ai-regulation-consultation-delay-2026",
+    "ts": "2026-12-07T05:30:44.503195+00:00"
+  },
+  {
+    "title": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, source says",
+    "event_key": "us-doj-nvidia-chip-smuggling-subpoena-2026",
+    "ts": "2026-12-07T05:30:44.503196+00:00"
+  },
+  {
+    "title": "Inside OpenAI's Medicare breach: Who knew what, and when",
+    "event_key": "openai-medicare-portal-breach-australia-2026",
+    "ts": "2026-12-07T05:30:44.503198+00:00"
+  },
+  {
+    "title": "OpenAI's Altman says US government to oversee cryptography",
+    "event_key": "openai-anthropic-cryptography-weakness-us-government-2026",
+    "ts": "2026-12-07T05:30:44.503199+00:00"
+  },
+  {
+    "title": "AI labs tell US government unreleased models could break encryption",
+    "event_key": "openai-anthropic-cryptography-weakness-us-government-2026",
+    "ts": "2026-12-07T05:30:44.503201+00:00"
+  },
+  {
+    "title": "中国牵头的AI标准，海外用起来了吗？",
+    "event_key": "china-ai-international-standards-78-2026",
+    "ts": "2026-12-07T05:30:44.503203+00:00"
+  },
+  {
+    "title": "The General-Purpose AI Code of Practice | Shaping Europe’s digital future",
+    "event_key": "eu-gpai-code-of-practice-signatories-2026",
+    "ts": "2026-12-07T05:30:44.503205+00:00"
+  },
+  {
+    "title": "FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools",
+    "event_key": "fbi-countershift-ai-cyber-defense-campaign-2026",
+    "ts": "2026-12-07T05:30:44.503207+00:00"
   }
 ]
