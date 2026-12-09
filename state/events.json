@@ -1,95 +1,5 @@
 [
   {
-    "title": "Announcing AI data preparation capabilities in Amazon SageMaker: Build high-quality datasets for model development workflows",
-    "event_key": "aws-sagemaker-ai-data-preparation-launch-2026",
-    "ts": "2026-11-18T05:23:24.223904+00:00"
-  },
-  {
-    "title": "Novo Nordisk modernizes manufacturing process documents with Amazon Bedrock AgentCore",
-    "event_key": "novo-nordisk-bedrock-agentcore-graphrag-2026",
-    "ts": "2026-11-18T05:23:24.223906+00:00"
-  },
-  {
-    "title": "重庆出台政策率先布局“词元经济”",
-    "event_key": "chongqing-token-economy-action-plan-2026-2028",
-    "ts": "2026-11-18T05:23:24.223907+00:00"
-  },
-  {
-    "title": "江苏印发《数字江苏建设“十五五”规划》",
-    "event_key": "jiangsu-digital-15th-five-year-plan-2026",
-    "ts": "2026-11-18T05:23:24.223909+00:00"
-  },
-  {
-    "title": "北京市朝阳区“十五五”时期推进城市全域数字化转型发展规划：“1335”总体架构，夯实数据驱动基础“一大支撑”，推进数实融合、数智治理、数智生活“三个领域”建设，构筑制度改革、技术创新和场景应用“三大动能”，强化“五大保障” – 智慧城市行业分析",
-    "event_key": "beijing-chaoyang-15th-five-year-digital-transformation-plan-2026",
-    "ts": "2026-11-18T05:23:24.223910+00:00"
-  },
-  {
-    "title": "国家发展改革委“奋进‘十五五’”系列新闻发布会“培育壮大新动能”主题会：介绍数字中国建设、人工智能发展、数据要素等十五五工作要点",
-    "event_key": "ndrc-15th-five-year-data-elements-ai-plus-2026",
-    "ts": "2026-11-18T05:23:24.223911+00:00"
-  },
-  {
-    "title": "北京筑牢AI4S数据底座：科学数据银行、国家新材料大数据中心材料数据集、“敖仓”科技语料库入选首批16个北京市首批人工智能赋能科学研究典型案例– 智慧城市行业分析",
-    "event_key": "beijing-ai4s-data-foundation-cases-2026",
-    "ts": "2026-11-18T05:23:24.223913+00:00"
-  },
-  {
-    "title": "GMT EIGHT - Latest - The National Data Administration convened a symposium on the pilot and pioneering work of data annotation to advance the construction of high-quality datasets through \"supply determined by demand\" and \"construction promoted by application.\"",
-    "event_key": "china-nda-data-annotation-pilot-symposium-2026",
-    "ts": "2026-11-18T05:23:24.223915+00:00"
-  },
-  {
-    "title": "ADROIT pioneering EU Data Act enforcement with historic first certification",
-    "event_key": "adroit-eu-data-act-first-dispute-body-certification-2026",
-    "ts": "2026-11-18T05:23:24.223917+00:00"
-  },
-  {
-    "title": "数据产量涨了十倍，愿意掏钱买数据的企业只有11.65%丨ToB产业观察",
-    "event_key": "china-trustworthy-data-space-commercialization-gap-2026",
-    "ts": "2026-11-18T05:23:24.223919+00:00"
-  },
-  {
-    "title": "SourceX Opens a Direct Licensing Route for Business Data Used in AI Training",
-    "event_key": "sourcex-business-data-licensing-program-2026",
-    "ts": "2026-11-18T05:23:24.223920+00:00"
-  },
-  {
-    "title": "大洋彼岸的数据中心成了洪水猛兽",
-    "event_key": "global-ai-datacenter-community-backlash-2026",
-    "ts": "2026-11-18T05:23:24.223922+00:00"
-  },
-  {
-    "title": "国家级试点密集落地，厦门以数智之力赋能高质量发展",
-    "event_key": "xiamen-data-standards-week-2026",
-    "ts": "2026-11-18T05:23:24.223923+00:00"
-  },
-  {
-    "title": "ISO/IEC 5259-5:2025 | IEC",
-    "event_key": "iso-iec-5259-5-2025-data-quality-governance",
-    "ts": "2026-11-18T05:23:24.223925+00:00"
-  },
-  {
-    "title": "FERC Rejects Most PJM Data Center Rules, Keeps 1 Registry",
-    "event_key": "ferc-pjm-large-load-registry-rejection-2026",
-    "ts": "2026-11-18T05:23:24.223926+00:00"
-  },
-  {
-    "title": "Friends of the Court Flock to the OpenAI Copyright Fight",
-    "event_key": "openai-copyright-mdi-amicus-briefs-2026",
-    "ts": "2026-11-18T05:23:24.223927+00:00"
-  },
-  {
-    "title": "The Coming Data Center Slowdown Might be Good for AI Developers",
-    "event_key": "us-data-center-slowdown-ai-developers-2026",
-    "ts": "2026-11-18T05:23:24.223929+00:00"
-  },
-  {
-    "title": "贵阳贵安力争十五五建成3000亿级数智产业集群",
-    "event_key": "guiyang-gui-an-15th-five-year-digital-cluster-2026",
-    "ts": "2026-11-18T05:23:24.223930+00:00"
-  },
-  {
     "title": "How the BMW Group governs hundreds of agents across thousands of developers",
     "event_key": "bmw-agent-harness-governance-aws-2026",
     "ts": "2026-11-20T05:05:57.728441+00:00"
@@ -1173,5 +1083,105 @@
     "title": "FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools",
     "event_key": "fbi-countershift-ai-cyber-defense-campaign-2026",
     "ts": "2026-12-07T05:30:44.503207+00:00"
+  },
+  {
+    "title": "Korea to put a price on books used for AI training",
+    "event_key": "korea-ai-pubdata-book-licensing-platform-2026",
+    "ts": "2026-12-09T08:50:55.566201+00:00"
+  },
+  {
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "event_key": "specter3-scientific-patent-embedding-models-2026",
+    "ts": "2026-12-09T08:50:55.566205+00:00"
+  },
+  {
+    "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+    "event_key": "cnx-dwight-bedrock-governed-ai-2026",
+    "ts": "2026-12-09T08:50:55.566207+00:00"
+  },
+  {
+    "title": "台湾の主権AIコーパスが65億トークンに到達、規模10倍超に 鴻海やGoogleも利用申請",
+    "event_key": "taiwan-sovereign-ai-corpus-6-5b-tokens-2026",
+    "ts": "2026-12-09T08:50:55.566210+00:00"
+  },
+  {
+    "title": "湖南省行业高质量数据集建设行动方案：强调“以模引数、用数赋模”，覆盖工业制造、农业农村、文化旅游等16个领域",
+    "event_key": "hunan-industry-high-quality-dataset-plan-2026",
+    "ts": "2026-12-09T08:50:55.566212+00:00"
+  },
+  {
+    "title": "赋能用数、生态强数四大行动、14项重点任务，建设200个高精尖产业高质量数据集– 智慧城市行业分析",
+    "event_key": "beijing-high-tech-industry-data-plan-2026-2028",
+    "ts": "2026-12-09T08:50:55.566214+00:00"
+  },
+  {
+    "title": "破解具身智能“数据荒”，杭州启动具身智能领域国家数据标注先行先试",
+    "event_key": "hangzhou-embodied-ai-data-annotation-pilot-2026",
+    "ts": "2026-12-09T08:50:55.566217+00:00"
+  },
+  {
+    "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+    "event_key": "aws-agentcore-elasticache-document-search-cache-2026",
+    "ts": "2026-12-09T08:50:55.566220+00:00"
+  },
+  {
+    "title": "北京政数局《推进数智北京创新中心高质量发展工作方案》：围绕数据创新、场景培育、评测验证、生态孵化、展示推广五大核心业务部署19项任务，打造成为国内领先、国际有影响力的数智品牌– 智慧城市行业分析",
+    "event_key": "beijing-shuzhi-innovation-center-workplan-2026",
+    "ts": "2026-12-09T08:50:55.566223+00:00"
+  },
+  {
+    "title": "How Commonwealth Bank of Australia built agentic data lineage",
+    "event_key": "cba-commdataiq-agentic-data-lineage-2026",
+    "ts": "2026-12-09T08:50:55.566225+00:00"
+  },
+  {
+    "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+    "event_key": "nasuni-ai-activate-agentcore-mcp-ga-2026",
+    "ts": "2026-12-09T08:50:55.566227+00:00"
+  },
+  {
+    "title": "New York Times sues SpaceX over Grok copyright infringement",
+    "event_key": "nyt-sues-spacex-grok-copyright-2026",
+    "ts": "2026-12-09T08:50:55.566230+00:00"
+  },
+  {
+    "title": "The New York Times Sues Musk’s SpaceXSI, Saying Grok Copied Millions of Articles",
+    "event_key": "nyt-sues-spacex-grok-copyright-2026",
+    "ts": "2026-12-09T08:50:55.566232+00:00"
+  },
+  {
+    "title": "Linux FoundationとIPA、「Open Data Spaces Foundation」の設立に向けた覚書を締結",
+    "event_key": "linux-foundation-ipa-open-data-spaces-foundation-mou-2026",
+    "ts": "2026-12-09T08:50:55.566234+00:00"
+  },
+  {
+    "title": "国家级脑机接口数据中心在沪启动筹建",
+    "event_key": "china-bci-national-data-center-shanghai-2026",
+    "ts": "2026-12-09T08:50:55.566237+00:00"
+  },
+  {
+    "title": "Force AI firms to reveal training data, creative industries tell UK government – report",
+    "event_key": "uk-creative-industries-training-data-transparency-report-2026",
+    "ts": "2026-12-09T08:50:55.566239+00:00"
+  },
+  {
+    "title": "BlackRock 2027 Outlook Warns State Grid Rules and Cost Fights Govern AI Data Center Pace",
+    "event_key": "blackrock-2027-outlook-ai-datacenter-grid-2026",
+    "ts": "2026-12-09T08:50:55.566242+00:00"
+  },
+  {
+    "title": "Google's search data licence arrives with the data left blank",
+    "event_key": "us-v-google-search-data-license-template-2026",
+    "ts": "2026-12-09T08:50:55.566244+00:00"
+  },
+  {
+    "title": "Ministry of Statistics and Programme Implementation (MoSPI) and Data Security Council of India (DSCI) sign MoU to enable trusted data sharing for official statistics",
+    "event_key": "india-mospi-dsci-trusted-data-sharing-mou-2026",
+    "ts": "2026-12-09T08:50:55.566247+00:00"
+  },
+  {
+    "title": "贵州数智十五五规划，推进算电协同，试点算力设施碳汇补偿",
+    "event_key": "guizhou-digital-intelligence-15th-five-year-plan-2026",
+    "ts": "2026-12-09T08:50:55.566249+00:00"
   }
 ]
