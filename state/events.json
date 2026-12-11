@@ -1,105 +1,5 @@
 [
   {
-    "title": "How the BMW Group governs hundreds of agents across thousands of developers",
-    "event_key": "bmw-agent-harness-governance-aws-2026",
-    "ts": "2026-11-20T05:05:57.728441+00:00"
-  },
-  {
-    "title": "How Airbnb uses cost per task to operate coding agents on Amazon Bedrock",
-    "event_key": "airbnb-cost-per-task-coding-agents-bedrock-2026",
-    "ts": "2026-11-20T05:05:57.728443+00:00"
-  },
-  {
-    "title": "AI进车间，制造换“大脑”_新华网江苏频道",
-    "event_key": "boqing-jiluan-welding-llm-nantong-filing-2026",
-    "ts": "2026-11-20T05:05:57.728445+00:00"
-  },
-  {
-    "title": "我国新增34家领航级智能工厂，日均词元调用量超3亿",
-    "event_key": "miit-34-lighthouse-smart-factories-2026",
-    "ts": "2026-11-20T05:05:57.728447+00:00"
-  },
-  {
-    "title": "从“会表演”到“能干活”，2026世界智能制造大会南京开幕",
-    "event_key": "miit-34-lighthouse-smart-factories-2026",
-    "ts": "2026-11-20T05:05:57.728450+00:00"
-  },
-  {
-    "title": "Scale Moves Into Hospital Operations With Five Purpose-Built AI Agents",
-    "event_key": "scale-hospital-operations-five-agents-2026",
-    "ts": "2026-11-20T05:05:57.728452+00:00"
-  },
-  {
-    "title": "Inside Track - When digital workers need a computer: How we’re using Windows 365 for Agents at Microsoft",
-    "event_key": "microsoft-windows365-for-agents-digital-worker-2026",
-    "ts": "2026-11-20T05:05:57.728454+00:00"
-  },
-  {
-    "title": "垂域大模型看山东丨劳保用品大模型：智配40万种产品的AI助手",
-    "event_key": "xinminghui-labor-protection-llm-shandong-2026",
-    "ts": "2026-11-20T05:05:57.728456+00:00"
-  },
-  {
-    "title": "入选OSCAR尖峰实践！联通数智自主规划智能体创出“智能客服”新解法",
-    "event_key": "china-unicom-ai-native-customer-service-agent-2026",
-    "ts": "2026-11-20T05:05:57.728459+00:00"
-  },
-  {
-    "title": "How Apollo Hospitals is bringing AI closer to the clinical frontline",
-    "event_key": "apollo-hospitals-microsoft-dth-agent-2026",
-    "ts": "2026-11-20T05:05:57.728461+00:00"
-  },
-  {
-    "title": "Dyania Health Brings Clinical Reasoning AI Inside the Hospital Firewall to Advance Patient Care with NVIDIA",
-    "event_key": "dyania-health-nvidia-synapsis-clinical-ai-2026",
-    "ts": "2026-11-20T05:05:57.728463+00:00"
-  },
-  {
-    "title": "上海医疗AI加速落地：CT影像肠癌筛查模型助患者提前发现中早期结直肠癌",
-    "event_key": "damo-coca2-ct-colorectal-screening-shanghai-2026",
-    "ts": "2026-11-20T05:05:57.728465+00:00"
-  },
-  {
-    "title": "Optimize AI economics on Amazon Bedrock with Accenture’s sequenced approach",
-    "event_key": "accenture-bedrock-token-cost-optimization-2026",
-    "ts": "2026-11-20T05:05:57.728466+00:00"
-  },
-  {
-    "title": "New Research Reveals 54% of Enterprises Have Abandoned Agentic AI Projects Due to Unclear Business Value",
-    "event_key": "snaplogic-agentic-enterprise-readiness-index-2026",
-    "ts": "2026-11-20T05:05:57.728469+00:00"
-  },
-  {
-    "title": "金融智能体进入制度化落地周期，天阳科技如何承接银行真实需求？",
-    "event_key": "tianyang-bank-financial-agent-institutionalization-2026",
-    "ts": "2026-11-20T05:05:57.728471+00:00"
-  },
-  {
-    "title": "Decagon Missions: Can Purpose-Built Orchestration Win Enterprise CX?",
-    "event_key": "decagon-missions-agentic-orchestration-launch-2026",
-    "ts": "2026-11-20T05:05:57.728473+00:00"
-  },
-  {
-    "title": "Microsoft Ignite 2026: Salesforce and Microsoft introduce Copilotforce",
-    "event_key": "microsoft-salesforce-copilotforce-ignite-2026",
-    "ts": "2026-11-20T05:05:57.728475+00:00"
-  },
-  {
-    "title": "香港货币及金融研究中心：金融机构Gen AI应用比例达90%",
-    "event_key": "hkma-hkimi-genai-finance-survey-2026",
-    "ts": "2026-11-20T05:05:57.728477+00:00"
-  },
-  {
-    "title": "UiPath Launches AI Coding Agent, Integrates Claude Code and Codex to Target Development Automation",
-    "event_key": "uipath-coding-agent-claude-codex-2026",
-    "ts": "2026-11-20T05:05:57.728479+00:00"
-  },
-  {
-    "title": "Siemens Integrates Agentic AI Into Additive Manufacturing To Enable Adaptive Production",
-    "event_key": "siemens-agentic-ai-additive-manufacturing-2026",
-    "ts": "2026-11-20T05:05:57.728481+00:00"
-  },
-  {
     "title": "理想造了一颗登上台积电讲台的芯片，却希望你在开车时彻底忘掉它",
     "event_key": "lixiang-mach-m100-chip-tsmc-oip-2026",
     "ts": "2026-11-22T04:22:25.149610+00:00"
@@ -1183,5 +1083,110 @@
     "title": "贵州数智十五五规划，推进算电协同，试点算力设施碳汇补偿",
     "event_key": "guizhou-digital-intelligence-15th-five-year-plan-2026",
     "ts": "2026-12-09T08:50:55.566249+00:00"
+  },
+  {
+    "title": "How GUESS builds shoppable looks with Amazon Bedrock",
+    "event_key": "guess-bedrock-shoppable-looks-styling-assistant-2026",
+    "ts": "2026-12-11T13:03:40.103861+00:00"
+  },
+  {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "event_key": "mazda-openai-astra-automotive-design-2026",
+    "ts": "2026-12-11T13:03:40.103864+00:00"
+  },
+  {
+    "title": "华为携手瑞金医院 病理AI规模化落地",
+    "event_key": "huawei-ruijin-ruipath-pathology-108-hospitals-2026",
+    "ts": "2026-12-11T13:03:40.103866+00:00"
+  },
+  {
+    "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+    "event_key": "jamf-agentic-assistant-bedrock-agentcore-2026",
+    "ts": "2026-12-11T13:03:40.103868+00:00"
+  },
+  {
+    "title": "在拉斯维加斯，看智能体“大上岗”",
+    "event_key": "aws-reinvent-2026-agent-governance-launch",
+    "ts": "2026-12-11T13:03:40.103871+00:00"
+  },
+  {
+    "title": "观心大模型CardioMind 2.0发布，复旦大学附属中山医院联合讯飞医疗打造会思考的专科AI",
+    "event_key": "cardiomind-2-0-zhongshan-iflytek-launch-2026",
+    "ts": "2026-12-11T13:03:40.103873+00:00"
+  },
+  {
+    "title": "企业AI不止个人提效！金山WPS要帮每家公司造一个组织级AI大脑",
+    "event_key": "wps-comate-workmind-enterprise-ai-2026",
+    "ts": "2026-12-11T13:03:40.103875+00:00"
+  },
+  {
+    "title": "“唤醒”数据 让智能体走出院墙——探访国家人工智能应用中试基地（医疗）·北京",
+    "event_key": "beijing-national-medical-ai-pilot-base-2026",
+    "ts": "2026-12-11T13:03:40.103878+00:00"
+  },
+  {
+    "title": "杭州银行依托智能体工厂落地400多个应用，强调AI建设保持“克制”",
+    "event_key": "hangzhou-bank-agent-factory-400-apps-2026",
+    "ts": "2026-12-11T13:03:40.103880+00:00"
+  },
+  {
+    "title": "蚂蚁数科AI生态持续扩容：超100家伙伴加入，落地近1000个AI项目",
+    "event_key": "ant-digital-tech-xinglan-1000-ai-projects-2026",
+    "ts": "2026-12-11T13:03:40.103883+00:00"
+  },
+  {
+    "title": "Delivering on AI at DHL",
+    "event_key": "dhl-ai-hr-recruitment-payroll-deployment-2026",
+    "ts": "2026-12-11T13:03:40.103885+00:00"
+  },
+  {
+    "title": "基层医院配齐“AI诊断助手”，让患者少跑腿！背后是三甲医院的云端赋能",
+    "event_key": "nanjing-gulou-cloud-imaging-ai-primary-care-2026",
+    "ts": "2026-12-11T13:03:40.103887+00:00"
+  },
+  {
+    "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+    "event_key": "databox-genie-agentcore-memory-personalization-2026",
+    "ts": "2026-12-11T13:03:40.103889+00:00"
+  },
+  {
+    "title": "Enable safe agentic payments through your agent with AgentCore payments",
+    "event_key": "aws-agentcore-payments-agentic-commerce-ga-2026",
+    "ts": "2026-12-11T13:03:40.103891+00:00"
+  },
+  {
+    "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+    "event_key": "aws-agentcore-payments-agentic-commerce-ga-2026",
+    "ts": "2026-12-11T13:03:40.103894+00:00"
+  },
+  {
+    "title": "金融Agentic AI走向规模化落地期：为何“热需求、慢落地”？IDC十大洞察拆解治理与工程化缺口",
+    "event_key": "idc-financial-agentic-ai-ten-insights-2026",
+    "ts": "2026-12-11T13:03:40.103896+00:00"
+  },
+  {
+    "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+    "event_key": "black-forest-labs-acquires-mimic-robotics-2026",
+    "ts": "2026-12-11T13:03:40.103899+00:00"
+  },
+  {
+    "title": "山东烟台：让人工智能“长”进车间里",
+    "event_key": "yantai-ai-plus-three-year-plan-park-2026",
+    "ts": "2026-12-11T13:03:40.103901+00:00"
+  },
+  {
+    "title": "申通川藏省区上线“AI搭子” 多场景助力旺季快递高效运转- 快递圈",
+    "event_key": "stto-ai-partner-chuanzang-express-deployment-2026",
+    "ts": "2026-12-11T13:03:40.103903+00:00"
+  },
+  {
+    "title": "AI开始重塑食品行业- AI",
+    "event_key": "starfield-starblend-ai-food-formula-2026",
+    "ts": "2026-12-11T13:03:40.103905+00:00"
+  },
+  {
+    "title": "启明信息自研企业AI平台上线，为长春制造业数智转型注入新动能",
+    "event_key": "qiming-enterprise-ai-platform-launch-2026",
+    "ts": "2026-12-11T13:03:40.103907+00:00"
   }
 ]
