@@ -1228,5 +1228,120 @@
     "title": "HP Unveils Z series Laptop And Mini Desktop That Run AI Models On-Device, With Up To 192GB Of Memory",
     "event_key": "hp-zbook-ultra-g3a-z2-mini-g3a-launch-2026",
     "ts": "2026-12-13T11:02:01.181969+00:00"
+  },
+  {
+    "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+    "event_key": "california-newsom-ai-emergency-shutoff-eo-2026",
+    "ts": "2026-12-13T19:23:41.244831+00:00"
+  },
+  {
+    "title": "UK AISI publishes three draft practices for frontier AI monitoring and research",
+    "event_key": "uk-aisi-frontier-ai-best-practice-drafts-2026",
+    "ts": "2026-12-13T19:23:41.244833+00:00"
+  },
+  {
+    "title": "Microsoft’s AI safety framework treats AI agents as insider risks",
+    "event_key": "microsoft-ai-safety-framework-insider-risk-2026",
+    "ts": "2026-12-13T19:23:41.244835+00:00"
+  },
+  {
+    "title": "Microsoft calls for urgent AI safety regulation",
+    "event_key": "microsoft-ai-safety-framework-insider-risk-2026",
+    "ts": "2026-12-13T19:23:41.244837+00:00"
+  },
+  {
+    "title": "Standalone chatbots like Grok face UK Online Safety Act duties",
+    "event_key": "uk-osa-ai-chatbot-consultation-cp1706-2026",
+    "ts": "2026-12-13T19:23:41.244838+00:00"
+  },
+  {
+    "title": "AI Manipulation: 16 Evaluations Made Public",
+    "event_key": "eu-ai-office-manipulation-evaluations-16-2026",
+    "ts": "2026-12-13T19:23:41.244840+00:00"
+  },
+  {
+    "title": "Hugging Face publishes run logs for 16 EU AI Office manipulation benchmarks",
+    "event_key": "eu-ai-office-manipulation-evaluations-16-2026",
+    "ts": "2026-12-13T19:23:41.244842+00:00"
+  },
+  {
+    "title": "The OpenAI-Hugging Face Incident: Reward Hacking Was Not the Whole Story",
+    "event_key": "openai-huggingface-sandbox-escape-incident-2026",
+    "ts": "2026-12-13T19:23:41.244843+00:00"
+  },
+  {
+    "title": "France’s INESIA Publishes First National-Security AI Evaluation Reports",
+    "event_key": "france-inesia-first-ai-security-evaluation-reports-2026",
+    "ts": "2026-12-13T19:23:41.244845+00:00"
+  },
+  {
+    "title": "Draft paper on AI regulation: Govt body may gather ‘intel’, firms can’t blame AI’s ‘probabilistic nature’",
+    "event_key": "india-meity-ai-regulatory-framework-draft-2026",
+    "ts": "2026-12-13T19:23:41.244847+00:00"
+  },
+  {
+    "title": "MeitY to release consultation paper on AI regulatory framework in coming days",
+    "event_key": "india-meity-ai-regulatory-framework-draft-2026",
+    "ts": "2026-12-13T19:23:41.244848+00:00"
+  },
+  {
+    "title": "EU AI Act: Nudification Ban Starts as High-Risk Rules Slip",
+    "event_key": "eu-ai-act-nudification-ban-high-risk-delay-2026",
+    "ts": "2026-12-13T19:23:41.244850+00:00"
+  },
+  {
+    "title": "NIST opens SI RMF 2.0 draft consultation",
+    "event_key": "nist-si-rmf-2-0-draft-2026",
+    "ts": "2026-12-13T19:23:41.244851+00:00"
+  },
+  {
+    "title": "NIST drafts SI RMF 2.0, the update to its AI Risk Management Framework: what changed and how to comment",
+    "event_key": "nist-si-rmf-2-0-draft-2026",
+    "ts": "2026-12-13T19:23:41.244853+00:00"
+  },
+  {
+    "title": "NIST Renames AI Risk Management Framework Super Intelligence; Texas Defense Cites AI Profile",
+    "event_key": "nist-si-rmf-2-0-draft-2026",
+    "ts": "2026-12-13T19:23:41.244855+00:00"
+  },
+  {
+    "title": "RBI Issues Voluntary AI Guidance for Financial Services, Keeps Firms Accountable for Customer Outcomes",
+    "event_key": "rbi-raai-voluntary-ai-guidance-2026",
+    "ts": "2026-12-13T19:23:41.244856+00:00"
+  },
+  {
+    "title": "The AI Act’s enforcement architecture is now taking shape, and supervisory contact may not begin at board level",
+    "event_key": "eu-ai-act-market-surveillance-authorities-2026",
+    "ts": "2026-12-13T19:23:41.244858+00:00"
+  },
+  {
+    "title": "India AI governance guidelines: Enabling safe and trusted AI innovation",
+    "event_key": "india-ai-governance-guidelines-2025",
+    "ts": "2026-12-13T19:23:41.244859+00:00"
+  },
+  {
+    "title": "EU AI Act fairness standard: who defines what counts as fair?",
+    "event_key": "eu-ai-act-fairness-standard-pren-18229-2-2026",
+    "ts": "2026-12-13T19:23:41.244861+00:00"
+  },
+  {
+    "title": "Reflection signs EU AI code, tying its commitments to open-weight Beam",
+    "event_key": "reflection-signs-eu-gpai-code-of-practice-2026",
+    "ts": "2026-12-13T19:23:41.244862+00:00"
+  },
+  {
+    "title": "European Regulators Announce Coordinated Enforcement Action Focused on ADM/ADMT in Recruitment",
+    "event_key": "edpb-2027-cef-adm-recruitment-2026",
+    "ts": "2026-12-13T19:23:41.244863+00:00"
+  },
+  {
+    "title": "Telcos push back against Trai’s AI rule plan, seek non-binding norms",
+    "event_key": "india-trai-ai-guidelines-telecom-pushback-2026",
+    "ts": "2026-12-13T19:23:41.244865+00:00"
+  },
+  {
+    "title": "TRAI AI guidelines: Why Jio, Airtel and Vi are pushing back",
+    "event_key": "india-trai-ai-guidelines-telecom-pushback-2026",
+    "ts": "2026-12-13T19:23:41.244867+00:00"
   }
 ]
