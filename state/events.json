@@ -1,110 +1,5 @@
 [
   {
-    "title": "理想造了一颗登上台积电讲台的芯片，却希望你在开车时彻底忘掉它",
-    "event_key": "lixiang-mach-m100-chip-tsmc-oip-2026",
-    "ts": "2026-11-22T04:22:25.149610+00:00"
-  },
-  {
-    "title": "苹果智能家居“回家”：HomeView发布，补课中国生态但坚守隐私与高端内核",
-    "event_key": "apple-homeview-smart-home-launch-2026",
-    "ts": "2026-11-22T04:22:25.149613+00:00"
-  },
-  {
-    "title": "又一AI眼镜总部基地落子黄埔：未来三年产值可超百亿元",
-    "event_key": "yiwen-smart-glasses-huangpu-hq-groundbreaking-2026",
-    "ts": "2026-11-22T04:22:25.149615+00:00"
-  },
-  {
-    "title": "天玑9600 Pro亮相半导体博览会，全大核+双NPU重构旗舰体验",
-    "event_key": "mediatek-dimensity-9600-pro-launch-2026",
-    "ts": "2026-11-22T04:22:25.149617+00:00"
-  },
-  {
-    "title": "手机、汽车、电视全覆盖，联发科展示多元AI芯片布局",
-    "event_key": "mediatek-dimensity-9600-pro-launch-2026",
-    "ts": "2026-11-22T04:22:25.149619+00:00"
-  },
-  {
-    "title": "Nvidia Brings RTX Spark AI PCs To India, With Laptops Starting At Rs 2.99 Lakh",
-    "event_key": "nvidia-rtx-spark-ai-pc-india-launch-2026",
-    "ts": "2026-11-22T04:22:25.149621+00:00"
-  },
-  {
-    "title": "奔驰加大智能化“反攻”！量产车位到车位，专为中国打造智舱",
-    "event_key": "mercedes-momenta-r7-cockpit-china-2026",
-    "ts": "2026-11-22T04:22:25.149623+00:00"
-  },
-  {
-    "title": "晚点独家丨地平线敲定征程7目标算力，舱驾一体产品命名“星空”",
-    "event_key": "horizon-journey7-starry-sky-cockpit-chip-2026",
-    "ts": "2026-11-22T04:22:25.149625+00:00"
-  },
-  {
-    "title": "Samsung prepares Galaxy AI on Snapdragon X Elite for its upcoming Android laptops",
-    "event_key": "samsung-galaxy-ai-snapdragon-x-elite-android-laptop-2026",
-    "ts": "2026-11-22T04:22:25.149627+00:00"
-  },
-  {
-    "title": "Apple expands Apple Intelligence beta testing in China to iPads and Macs",
-    "event_key": "apple-intelligence-china-ipad-mac-beta-2026",
-    "ts": "2026-11-22T04:22:25.149629+00:00"
-  },
-  {
-    "title": "AI Glasses Boom Draws Samsung, Apple as Privacy Risks Mount",
-    "event_key": "ai-glasses-boom-samsung-apple-privacy-2026",
-    "ts": "2026-11-22T04:22:25.149631+00:00"
-  },
-  {
-    "title": "全球Meta一家独大，中国AI眼镜为何还在混战？-36氪",
-    "event_key": "ai-glasses-boom-samsung-apple-privacy-2026",
-    "ts": "2026-11-22T04:22:25.149633+00:00"
-  },
-  {
-    "title": "全球AI眼镜上半年出货量同比增长263% 智能眼镜渗透率有望迎向上拐点_新浪财经_新浪网",
-    "event_key": "ai-glasses-boom-samsung-apple-privacy-2026",
-    "ts": "2026-11-22T04:22:25.149634+00:00"
-  },
-  {
-    "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-    "event_key": "signal-blocks-os-ai-agents-screenshot-2026",
-    "ts": "2026-11-22T04:22:25.149637+00:00"
-  },
-  {
-    "title": "ST25DA-C：首款完全符合 Matter 1.6 标准的器件，已成为众多行业巨头实现 NFC 配网的核心器件",
-    "event_key": "st25da-c-matter-1-6-nfc-commissioning-2026",
-    "ts": "2026-11-22T04:22:25.149639+00:00"
-  },
-  {
-    "title": "全球首款星闪音箱因科美SL10通过OpenHarmony兼容性测评",
-    "event_key": "eacome-sl10-nearlink-speaker-openharmony-2026",
-    "ts": "2026-11-22T04:22:25.149641+00:00"
-  },
-  {
-    "title": "华为的AI手机来了！",
-    "event_key": "huawei-osta-xingmang-o1-pro-ai-phone-launch-2026",
-    "ts": "2026-11-22T04:22:25.149643+00:00"
-  },
-  {
-    "title": "京东双11 AI眼镜成交额翻倍增长，AR眼镜出货量首破百万台",
-    "event_key": "jd-double11-2026-ai-ar-glasses-sales",
-    "ts": "2026-11-22T04:22:25.149644+00:00"
-  },
-  {
-    "title": "Watchdog says AI smart glasses may violate your privacy",
-    "event_key": "dutch-ap-smart-glasses-privacy-warning-2026",
-    "ts": "2026-11-22T04:22:25.149646+00:00"
-  },
-  {
-    "title": "Dutch privacy watchdog warns consumers against purchasing smart glasses: Here’s why",
-    "event_key": "dutch-ap-smart-glasses-privacy-warning-2026",
-    "ts": "2026-11-22T04:22:25.149648+00:00"
-  },
-  {
-    "title": "量额齐超苹果联，想的PC和平板靠AI赢下一局，然后呢？",
-    "event_key": "idc-q3-2026-pcd-lenovo-ai-pc-share",
-    "ts": "2026-11-22T04:22:25.149650+00:00"
-  },
-  {
     "title": "生成式人工智能服务安全认证实施规则 （版本号：A/0）",
     "event_key": "cqc-genai-security-certification-rule-2026",
     "ts": "2026-11-23T04:59:29.229347+00:00"
@@ -1188,5 +1083,150 @@
     "title": "启明信息自研企业AI平台上线，为长春制造业数智转型注入新动能",
     "event_key": "qiming-enterprise-ai-platform-launch-2026",
     "ts": "2026-12-11T13:03:40.103907+00:00"
+  },
+  {
+    "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+    "event_key": "wuwen-xinqiong-guangdong-unicom-ai-pc-2026",
+    "ts": "2026-12-13T11:02:01.181928+00:00"
+  },
+  {
+    "title": "小米AI眼镜Pro正式发布，搭载眼动追踪及超低功耗环境感知摄像头，售价2799元",
+    "event_key": "xiaomi-ai-glasses-pro-launch-2026",
+    "ts": "2026-12-13T11:02:01.181931+00:00"
+  },
+  {
+    "title": "爆款沉淀一年半后，小米眼镜想帮 AI 看清你",
+    "event_key": "xiaomi-ai-glasses-pro-launch-2026",
+    "ts": "2026-12-13T11:02:01.181933+00:00"
+  },
+  {
+    "title": "小米三星AI眼镜“接力”上新 显示功能成下一竞争锚点",
+    "event_key": "xiaomi-ai-glasses-pro-launch-2026",
+    "ts": "2026-12-13T11:02:01.181934+00:00"
+  },
+  {
+    "title": "Behind the 127% Surge in AI Glasses Shipments: Return Rates Hit 30%, Who's Actually Making Money?",
+    "event_key": "xiaomi-ai-glasses-pro-launch-2026",
+    "ts": "2026-12-13T11:02:01.181935+00:00"
+  },
+  {
+    "title": "雷鸟再推全彩光学方案，AI眼镜争夺视觉交互入口",
+    "event_key": "rayneo-io-plus-fullcolor-microled-2026",
+    "ts": "2026-12-13T11:02:01.181937+00:00"
+  },
+  {
+    "title": "万元级国产AI眼镜王炸！雷鸟iO+用上芯片光刻工艺、自研4B大模型，联合腾讯阿里字节搞定生态",
+    "event_key": "rayneo-io-plus-fullcolor-microled-2026",
+    "ts": "2026-12-13T11:02:01.181938+00:00"
+  },
+  {
+    "title": "Samsung lets Gentle Monster, Warby Parker own AI glasses rollout",
+    "event_key": "samsung-google-intelligent-eyewear-launch-2026",
+    "ts": "2026-12-13T11:02:01.181940+00:00"
+  },
+  {
+    "title": "Samsung's AI glasses debut in South Korea amid strong demand",
+    "event_key": "samsung-google-intelligent-eyewear-launch-2026",
+    "ts": "2026-12-13T11:02:01.181942+00:00"
+  },
+  {
+    "title": "Google-Samsung AI Glasses Land Dec. 10 From $449",
+    "event_key": "samsung-google-intelligent-eyewear-launch-2026",
+    "ts": "2026-12-13T11:02:01.181943+00:00"
+  },
+  {
+    "title": "Google puts AI on your face with new smart glasses",
+    "event_key": "samsung-google-intelligent-eyewear-launch-2026",
+    "ts": "2026-12-13T11:02:01.181945+00:00"
+  },
+  {
+    "title": "梅赛德斯-奔驰发布MB.OS 2.0.0 OTA，「车位到车位」辅助驾驶上车",
+    "event_key": "mercedes-mbos-2-0-ota-park-to-park-2026",
+    "ts": "2026-12-13T11:02:01.181946+00:00"
+  },
+  {
+    "title": "Qualcomm plans a dedicated AI coprocessor for phones by 2028",
+    "event_key": "qualcomm-ai-coprocessor-mwc-2027",
+    "ts": "2026-12-13T11:02:01.181948+00:00"
+  },
+  {
+    "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+    "event_key": "apple-robotic-homeview-j595-2027",
+    "ts": "2026-12-13T11:02:01.181949+00:00"
+  },
+  {
+    "title": "小米或首发高通独立AI芯片，手机进入双芯AI时代？_热点资讯",
+    "event_key": "qualcomm-firewheel-ai-coprocessor-xiaomi-leeds-2026",
+    "ts": "2026-12-13T11:02:01.181951+00:00"
+  },
+  {
+    "title": "Qualcomm’s dedicated AI chip could debut in a Xiaomi phone destined for global markets",
+    "event_key": "qualcomm-firewheel-ai-coprocessor-xiaomi-leeds-2026",
+    "ts": "2026-12-13T11:02:01.181952+00:00"
+  },
+  {
+    "title": "Exclusive: Xiaomi lines up the first phone with Qualcomm's HBM-class AI chip",
+    "event_key": "qualcomm-firewheel-ai-coprocessor-xiaomi-leeds-2026",
+    "ts": "2026-12-13T11:02:01.181954+00:00"
+  },
+  {
+    "title": "雷鸟智能眼镜出货量破百万，个人智能体成行业竞争焦点",
+    "event_key": "rayneo-series-c-1m-shipments-2026",
+    "ts": "2026-12-13T11:02:01.181955+00:00"
+  },
+  {
+    "title": "RayNeo Reaches 1M Shipments, Becomes Unicorn",
+    "event_key": "rayneo-series-c-1m-shipments-2026",
+    "ts": "2026-12-13T11:02:01.181957+00:00"
+  },
+  {
+    "title": "RayNeo Achieves Unicorn Status With Series C Funding, Surpasses One Million Shipments",
+    "event_key": "rayneo-series-c-1m-shipments-2026",
+    "ts": "2026-12-13T11:02:01.181958+00:00"
+  },
+  {
+    "title": "RayNeo Completes Series C Funding, Surpasses One Million Smart Glasses Shipped Worldwide",
+    "event_key": "rayneo-series-c-1m-shipments-2026",
+    "ts": "2026-12-13T11:02:01.181959+00:00"
+  },
+  {
+    "title": "RayNeo Raises Series C, Tops 1M Smart Glasses",
+    "event_key": "rayneo-series-c-1m-shipments-2026",
+    "ts": "2026-12-13T11:02:01.181960+00:00"
+  },
+  {
+    "title": "雷鸟创新跻身全球科技独角兽，成首个出货破百万台的中国AR眼镜品牌",
+    "event_key": "rayneo-series-c-1m-shipments-2026",
+    "ts": "2026-12-13T11:02:01.181962+00:00"
+  },
+  {
+    "title": "又一深圳AI眼镜独角兽诞生！出货量突破百万",
+    "event_key": "rayneo-series-c-1m-shipments-2026",
+    "ts": "2026-12-13T11:02:01.181963+00:00"
+  },
+  {
+    "title": "弋途科技发布小途超级智能体，AI座舱累计交付达百万级",
+    "event_key": "yitu-xiaotu-super-agent-ai-cockpit-2026",
+    "ts": "2026-12-13T11:02:01.181964+00:00"
+  },
+  {
+    "title": "软硬件巨头竞逐智能体手机 突破生态壁垒是第一道关",
+    "event_key": "huawei-xingmang-ai-phone-brand-launch-2026",
+    "ts": "2026-12-13T11:02:01.181965+00:00"
+  },
+  {
+    "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+    "event_key": "zte-home-edge-ai-semantic-alignment-2026",
+    "ts": "2026-12-13T11:02:01.181967+00:00"
+  },
+  {
+    "title": "LS30 2026：天玑9600 Pro，为智能体AI时代备好移动计算底座",
+    "event_key": "mediatek-dimensity-9600-pro-launch-2026",
+    "ts": "2026-12-13T11:02:01.181968+00:00"
+  },
+  {
+    "title": "HP Unveils Z series Laptop And Mini Desktop That Run AI Models On-Device, With Up To 192GB Of Memory",
+    "event_key": "hp-zbook-ultra-g3a-z2-mini-g3a-launch-2026",
+    "ts": "2026-12-13T11:02:01.181969+00:00"
   }
 ]
