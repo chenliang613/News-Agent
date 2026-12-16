@@ -1,230 +1,5 @@
 [
   {
-    "title": "生成式人工智能服务安全认证实施规则 （版本号：A/0）",
-    "event_key": "cqc-genai-security-certification-rule-2026",
-    "ts": "2026-11-23T04:59:29.229347+00:00"
-  },
-  {
-    "title": "Governor Newsom’s nation-leading AI safety framework is getting even stronger as California releases next steps on mandatory safety standards and oversight",
-    "event_key": "california-ai-safety-report-2026",
-    "ts": "2026-11-23T04:59:29.229349+00:00"
-  },
-  {
-    "title": "California Report Urges Mandatory Frontier AI Standards, Independent Verification and Shutdown Powers",
-    "event_key": "california-ai-safety-report-2026",
-    "ts": "2026-11-23T04:59:29.229350+00:00"
-  },
-  {
-    "title": "Newsom touts an AI kill switch to halt dangerous OpenAI, Anthropic releases",
-    "event_key": "california-ai-safety-report-2026",
-    "ts": "2026-11-23T04:59:29.229352+00:00"
-  },
-  {
-    "title": "Trump administration moves to block China from indirect access to American AI technology - ABC News",
-    "event_key": "us-bis-remote-access-ai-chip-rule-2026",
-    "ts": "2026-11-23T04:59:29.229353+00:00"
-  },
-  {
-    "title": "China vows countermeasures over the new US chip rule as the Huang scandal fuels a push in Congress to block AI chip sales",
-    "event_key": "us-bis-remote-access-ai-chip-rule-2026",
-    "ts": "2026-11-23T04:59:29.229354+00:00"
-  },
-  {
-    "title": "S'pore & China sign MOUs on transport, green industry; AI frameworks mapped",
-    "event_key": "singapore-china-imda-caict-ai-framework-mapping-2026",
-    "ts": "2026-11-23T04:59:29.229356+00:00"
-  },
-  {
-    "title": "Singapore, China Ink Green Shipping, AI Governance Deals",
-    "event_key": "singapore-china-imda-caict-ai-framework-mapping-2026",
-    "ts": "2026-11-23T04:59:29.229358+00:00"
-  },
-  {
-    "title": "Singapore and China deepen digital cooperation on cross-border data flows and AI governance",
-    "event_key": "singapore-china-imda-caict-ai-framework-mapping-2026",
-    "ts": "2026-11-23T04:59:29.229359+00:00"
-  },
-  {
-    "title": "The EU AI Act After The Digital Omnibus: What Has Changed For Businesses | Legal 500",
-    "event_key": "eu-digital-omnibus-ai-2026-1744-in-force-2026",
-    "ts": "2026-11-23T04:59:29.229361+00:00"
-  },
-  {
-    "title": "What the EU AI Act requires of companies in 2026 and 2027",
-    "event_key": "eu-ai-act-omnibus-2026-2027-obligations",
-    "ts": "2026-11-23T04:59:29.229362+00:00"
-  },
-  {
-    "title": "The 2026 Midterms and AI: Five Areas to Watch and How Companies Can Prepare",
-    "event_key": "us-2026-midterms-ai-oversight-outlook-2026",
-    "ts": "2026-11-23T04:59:29.229363+00:00"
-  },
-  {
-    "title": "EU Scientific and Ethics Advisors Call for Independent AI Model Evaluation",
-    "event_key": "eu-gcsa-ege-joint-statement-ai-governance-2026",
-    "ts": "2026-11-23T04:59:29.229365+00:00"
-  },
-  {
-    "title": "Report of the Rapid Review into Australian Government arrangements for an AI-driven cyber incident - Department of the Prime Minister and Cabinet",
-    "event_key": "australia-rapid-review-ai-cyber-incident-2026",
-    "ts": "2026-11-23T04:59:29.229366+00:00"
-  },
-  {
-    "title": "AI governance: India has made progress on strengthening its frameworks",
-    "event_key": "india-ai-governance-frameworks-progress-2026",
-    "ts": "2026-11-23T04:59:29.229367+00:00"
-  },
-  {
-    "title": "From Regulatory Overlap to Regulatory Coherence, or Reduced Compliance? - Faculteit Rechtsgeleerdheid en Criminologische Wetenschappen",
-    "event_key": "eu-mdr-annex1-section-b-ai-medical-device-shift-2026",
-    "ts": "2026-11-23T04:59:29.229369+00:00"
-  },
-  {
-    "title": "沙盒逃逸事件频发引起AI安全之争,吉林大学人工智能学院研究员陈贺昌接受采访",
-    "event_key": "global-ai-sandbox-escape-incidents-2026",
-    "ts": "2026-11-23T04:59:29.229370+00:00"
-  },
-  {
-    "title": "Banks Have Had It Up to Here With Your AI Agent",
-    "event_key": "us-banks-ban-third-party-ai-agents-2026",
-    "ts": "2026-11-23T04:59:29.229372+00:00"
-  },
-  {
-    "title": "中国工业互联网研究院开启新一轮生成式人工智能备案咨询服务",
-    "event_key": "china-aii-genai-filing-consulting-2026",
-    "ts": "2026-11-23T04:59:29.229373+00:00"
-  },
-  {
-    "title": "Contracting To Address Agentic AI Governance",
-    "event_key": "agentic-ai-contracting-governance-guidance-2026",
-    "ts": "2026-11-23T04:59:29.229374+00:00"
-  },
-  {
-    "title": "Why Congress and the European Parliament need an AI safety dialogue",
-    "event_key": "us-eu-ai-safety-dialogue-tld-proposal-2026",
-    "ts": "2026-11-23T04:59:29.229376+00:00"
-  },
-  {
-    "title": "FDA Adopts Super Intelligence Terminology Under EO 14434",
-    "event_key": "fda-super-intelligence-terminology-eo-14434-2026",
-    "ts": "2026-11-23T04:59:29.229377+00:00"
-  },
-  {
-    "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-    "event_key": "openai-pachocki-perplexity-ai-speed-limit-2026",
-    "ts": "2026-11-23T04:59:29.229378+00:00"
-  },
-  {
-    "title": "国家数据局第二批可信数据空间创新发展试点：推进企业、行业、城市三类可信数据空间试点，7大任务，15个领域方向，2026年12月4日前完成申报（附申报指南、重点场景、价值评价体系指引） – 智慧城市行业分析",
-    "event_key": "china-nda-trustworthy-data-space-pilot-batch2-2026",
-    "ts": "2026-11-25T06:21:05.891582+00:00"
-  },
-  {
-    "title": "蚂蚁OceanBase发布湖库一体AI数据平台OceanLake，核心引擎向全球开源",
-    "event_key": "ant-oceanbase-oceanlake-ai-data-platform-launch-2026",
-    "ts": "2026-11-25T06:21:05.891585+00:00"
-  },
-  {
-    "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-    "event_key": "aws-bedrock-trusted-access-api-efs-edc-2026",
-    "ts": "2026-11-25T06:21:05.891587+00:00"
-  },
-  {
-    "title": "인공지능 데이터센터 신속 구축 위한 '인공지능 데이터센터 특별법' 하위법령 제정안 입법예고",
-    "event_key": "korea-aidc-special-law-subordinate-legislation-2026",
-    "ts": "2026-11-25T06:21:05.891588+00:00"
-  },
-  {
-    "title": "AI 데이터센터 구축 빨라진다…인허가 일괄처리·평가 특례 마련",
-    "event_key": "korea-aidc-special-law-subordinate-legislation-2026",
-    "ts": "2026-11-25T06:21:05.891590+00:00"
-  },
-  {
-    "title": "과기정통부-기후부, 인공지능 데이터센터 신속 구축을 위한 전력계통영향평가 제도 개선 추진",
-    "event_key": "korea-aidc-special-law-subordinate-legislation-2026",
-    "ts": "2026-11-25T06:21:05.891591+00:00"
-  },
-  {
-    "title": "什么是可信数据空间？新数据基础设施正在为生活提供便利→",
-    "event_key": "china-trusted-data-space-pilot-progress-2026",
-    "ts": "2026-11-25T06:21:05.891593+00:00"
-  },
-  {
-    "title": "数字广东建设“十五五”规划：到2030年，成为全国领先的智能创新高地和应用典范，数字广东升级跃迁为“数智广东”",
-    "event_key": "guangdong-digital-15th-five-year-plan-2026",
-    "ts": "2026-11-25T06:21:05.891595+00:00"
-  },
-  {
-    "title": "AICA, 광주 AI데이터안심존 본격 가동…“미개방 데이터도 안전하게 활용”",
-    "event_key": "korea-gwangju-ai-data-safe-zone-launch-2026",
-    "ts": "2026-11-25T06:21:05.891597+00:00"
-  },
-  {
-    "title": "광주에 ‘AI데이터안심존’ 개소…미개방 데이터 활용 문턱 낮춘다",
-    "event_key": "korea-gwangju-ai-data-safe-zone-launch-2026",
-    "ts": "2026-11-25T06:21:05.891599+00:00"
-  },
-  {
-    "title": "Labor wins Coalition support for AI copyright change despite backlash - ABC News & Headlines – Australian Broadcasting Corporation",
-    "event_key": "australia-ai-inquiry-copyright-payment-2026",
-    "ts": "2026-11-25T06:21:05.891600+00:00"
-  },
-  {
-    "title": "China details 78 international AI standards projects",
-    "event_key": "china-samr-78-ai-international-standards-2026",
-    "ts": "2026-11-25T06:21:05.891602+00:00"
-  },
-  {
-    "title": "China leads push for global generative AI governance standards",
-    "event_key": "china-samr-78-ai-international-standards-2026",
-    "ts": "2026-11-25T06:21:05.891604+00:00"
-  },
-  {
-    "title": "Polish parliament adopts legislation to implement EU Data Act",
-    "event_key": "poland-parliament-eu-data-act-implementation-2026",
-    "ts": "2026-11-25T06:21:05.891605+00:00"
-  },
-  {
-    "title": "《数字大连建设“十五五”行动计划》正式印发：8方面重点任务，建成东北亚数字经济高地和全国重要的数据流通节点",
-    "event_key": "dalian-digital-15th-five-year-action-plan-2026",
-    "ts": "2026-11-25T06:21:05.891607+00:00"
-  },
-  {
-    "title": "China plans digital-economy law, infrastructure for cross-border data flows | MLex | Specialist news and analysis on legal risk and regulation",
-    "event_key": "china-nda-digital-economy-law-cross-border-data-plan-2026",
-    "ts": "2026-11-25T06:21:05.891609+00:00"
-  },
-  {
-    "title": "China standardizes AI token measurement to bring order to its industry",
-    "event_key": "china-nda-ai-token-measurement-standards-2026",
-    "ts": "2026-11-25T06:21:05.891611+00:00"
-  },
-  {
-    "title": "China Plans to Strengthen AI Token Standards as Part of Computing Technology Development",
-    "event_key": "china-nda-ai-token-measurement-standards-2026",
-    "ts": "2026-11-25T06:21:05.891612+00:00"
-  },
-  {
-    "title": "AI developers can license more than 3.5 million hours of video from CuriosityStream",
-    "event_key": "curiositystream-ai-training-data-licensing-2026",
-    "ts": "2026-11-25T06:21:05.891614+00:00"
-  },
-  {
-    "title": "世界のAIデータセンター確定案件、必要量の3分の1…SKテレコム「韓国がアジア拠点を担うゴールデンタイム」",
-    "event_key": "sk-telecom-ai-datacenter-korea-hub-2026",
-    "ts": "2026-11-25T06:21:05.891615+00:00"
-  },
-  {
-    "title": "【데일리 ESG 정책 브리핑】대기업 내부거래 841조원·AI 데이터센터 50MW 이하 전력평가 면제 추진",
-    "event_key": "korea-aidc-special-law-enforcement-decree-2026",
-    "ts": "2026-11-25T06:21:05.891617+00:00"
-  },
-  {
-    "title": "AI data centers throw another wrench into chaotic UN climate talks",
-    "event_key": "cop31-ai-datacenter-electricity-pledge-2026",
-    "ts": "2026-11-25T06:21:05.891618+00:00"
-  },
-  {
     "title": "从炼钢到炼数，全球首个群体智能钢铁大模型在南钢规模商用，推动多场景数智价值释放 - 华为",
     "event_key": "nangang-yuanye-steel-llm-scale-deployment-2026",
     "ts": "2026-11-27T06:02:53.094153+00:00"
@@ -1343,5 +1118,130 @@
     "title": "TRAI AI guidelines: Why Jio, Airtel and Vi are pushing back",
     "event_key": "india-trai-ai-guidelines-telecom-pushback-2026",
     "ts": "2026-12-13T19:23:41.244867+00:00"
+  },
+  {
+    "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+    "event_key": "spirit-airlines-data-sale-google-ai-training-2026",
+    "ts": "2026-12-16T10:43:58.299358+00:00"
+  },
+  {
+    "title": "AI data buyers target bankruptcy estates with offers for workers’ records, Ars finds",
+    "event_key": "spirit-airlines-data-sale-google-ai-training-2026",
+    "ts": "2026-12-16T10:43:58.299361+00:00"
+  },
+  {
+    "title": "数智北京系统化规划：将适度超前布局数智基础设施，打造人工智能原生超大城市数据智能底座，强化政务大模型共性能力，分层引导垂直领域模型和智能体建设– 智慧城市行业分析",
+    "event_key": "beijing-15th-five-year-digital-intelligence-plan-2026",
+    "ts": "2026-12-16T10:43:58.299363+00:00"
+  },
+  {
+    "title": "北京朝阳打造全球首个数据商务区",
+    "event_key": "beijing-chaoyang-data-business-district-dbd-2026",
+    "ts": "2026-12-16T10:43:58.299366+00:00"
+  },
+  {
+    "title": "2026年电池ID国际数字生态共建行动成果在京发布 ——夯实可信流通底座，共筑国际互信桥梁",
+    "event_key": "china-battery-id-international-data-ecosystem-2026",
+    "ts": "2026-12-16T10:43:58.299368+00:00"
+  },
+  {
+    "title": "Polish senate passes bill on implementation of EU Data Act",
+    "event_key": "poland-eu-data-act-implementation-bill-2026",
+    "ts": "2026-12-16T10:43:58.299370+00:00"
+  },
+  {
+    "title": "The New York Times reaches AI licensing deal with Google",
+    "event_key": "nyt-google-ai-licensing-deal-2026",
+    "ts": "2026-12-16T10:43:58.299372+00:00"
+  },
+  {
+    "title": "New York Times Licenses Content to Google AI While Suing Rivals",
+    "event_key": "nyt-google-ai-licensing-deal-2026",
+    "ts": "2026-12-16T10:43:58.299375+00:00"
+  },
+  {
+    "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+    "event_key": "manycore-spatialverse-physical-ai-data-2026",
+    "ts": "2026-12-16T10:43:58.299378+00:00"
+  },
+  {
+    "title": "COPYRIGHT NEWS: Snowflake is latest AI developer to be sued over pirated books (Dec 15, 2026)",
+    "event_key": "king-v-snowflake-books3-copyright-suit-2026",
+    "ts": "2026-12-16T10:43:58.299381+00:00"
+  },
+  {
+    "title": "AI companies can circumvent UK copyright rules by “offshoring” training says Court Of Appeal judgement in Stability vs Getty battle",
+    "event_key": "uk-court-of-appeal-getty-v-stability-offshore-training-2026",
+    "ts": "2026-12-16T10:43:58.299383+00:00"
+  },
+  {
+    "title": "国产超节点，“旗舰”来了！",
+    "event_key": "sugon-scalex192-supernode-haic-2026",
+    "ts": "2026-12-16T10:43:58.299386+00:00"
+  },
+  {
+    "title": "Compute policy pivots to spur AI adoption",
+    "event_key": "china-local-computing-voucher-expansion-2026",
+    "ts": "2026-12-16T10:43:58.299388+00:00"
+  },
+  {
+    "title": "AI数据基础设施市场观察（附《2025—2026年中国AI数据基础设施市场发展研究报告》）",
+    "event_key": "china-ai-data-infrastructure-market-report-2026",
+    "ts": "2026-12-16T10:43:58.299390+00:00"
+  },
+  {
+    "title": "Shutterstock Builds on Leadership in Multimodal Data Licensing with New AI Data Platform",
+    "event_key": "shutterstock-ai-data-platform-launch-2026",
+    "ts": "2026-12-16T10:43:58.299392+00:00"
+  },
+  {
+    "title": "KPA Prepares AI Licenses with Over 300 Publishers",
+    "event_key": "korea-kpa-ai-book-licensing-platform-2026",
+    "ts": "2026-12-16T10:43:58.299394+00:00"
+  },
+  {
+    "title": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI — over 700 works identified as torrented, with a further 20,000 allegedly illegally used for AI training",
+    "event_key": "anthropic-music-publishers-torrent-training-lawsuit-2026",
+    "ts": "2026-12-16T10:43:58.299396+00:00"
+  },
+  {
+    "title": "UMPG, Concord, and ABKCO file third amended complaint in $3B lawsuit against Anthropic and its CEO",
+    "event_key": "anthropic-music-publishers-torrent-training-lawsuit-2026",
+    "ts": "2026-12-16T10:43:58.299398+00:00"
+  },
+  {
+    "title": "Meta Eyed 20M Books for AI in Project Vellum",
+    "event_key": "meta-project-vellum-book-scanning-2026",
+    "ts": "2026-12-16T10:43:58.299401+00:00"
+  },
+  {
+    "title": "Meta planned to destroy up to 20 million books to feed its AI models",
+    "event_key": "meta-project-vellum-book-scanning-2026",
+    "ts": "2026-12-16T10:43:58.299403+00:00"
+  },
+  {
+    "title": "Meta Destroys Books in Project Vellum, Citing ‘Fair Use’ to Train Its AI Models",
+    "event_key": "meta-project-vellum-book-scanning-2026",
+    "ts": "2026-12-16T10:43:58.299405+00:00"
+  },
+  {
+    "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+    "event_key": "meta-project-vellum-book-scanning-2026",
+    "ts": "2026-12-16T10:43:58.299407+00:00"
+  },
+  {
+    "title": "Millions of Private AI Chats at Risk of Being Sold Off",
+    "event_key": "character-ai-bankruptcy-chat-data-sale-2026",
+    "ts": "2026-12-16T10:43:58.299409+00:00"
+  },
+  {
+    "title": "Character.AI Sale: 190M Users, Opt-In Data Transfer (2026)",
+    "event_key": "character-ai-bankruptcy-chat-data-sale-2026",
+    "ts": "2026-12-16T10:43:58.299411+00:00"
+  },
+  {
+    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+    "event_key": "neuralwatt-inference-power-optimize-2026",
+    "ts": "2026-12-16T10:43:58.299413+00:00"
   }
 ]
