@@ -1243,5 +1243,105 @@
     "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
     "event_key": "neuralwatt-inference-power-optimize-2026",
     "ts": "2026-12-16T10:43:58.299413+00:00"
+  },
+  {
+    "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+    "event_key": "gs-caltex-agent-mlops-sagemaker-2026",
+    "ts": "2026-12-18T03:28:09.824346+00:00"
+  },
+  {
+    "title": "Agentic AI Handles 120,000 Daily Chats Using Amazon Nova at Ryanair | Case Study | AWS",
+    "event_key": "ryanair-agentcore-nova-customer-service-2026",
+    "ts": "2026-12-18T03:28:09.824348+00:00"
+  },
+  {
+    "title": "TELUS case study | Google Cloud",
+    "event_key": "telus-gemini-customer-experience-2026",
+    "ts": "2026-12-18T03:28:09.824349+00:00"
+  },
+  {
+    "title": "字节大模型ARR超500亿元，企业AI开始核算组织收益",
+    "event_key": "volcengine-force-2026-arr-500b",
+    "ts": "2026-12-18T03:28:09.824351+00:00"
+  },
+  {
+    "title": "三菱日联金融将与AWS共建新一代智能体架构，集团AI利用率已提升至89%",
+    "event_key": "mufg-aws-agentic-architecture-2026",
+    "ts": "2026-12-18T03:28:09.824352+00:00"
+  },
+  {
+    "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+    "event_key": "sevii-bedrock-autonomous-cyber-defense-2026",
+    "ts": "2026-12-18T03:28:09.824353+00:00"
+  },
+  {
+    "title": "OpenAI Reports Enterprise AI Usage Gap Widening as Agent Use Grows",
+    "event_key": "openai-enterprise-signals-usage-gap-2026",
+    "ts": "2026-12-18T03:28:09.824355+00:00"
+  },
+  {
+    "title": "韩国启动“全民AI”计划，SK Telecom、KT、Kakao首批服务15日上午10时上线",
+    "event_key": "korea-ai-for-everyone-moduai-launch-2026",
+    "ts": "2026-12-18T03:28:09.824356+00:00"
+  },
+  {
+    "title": "股份制银行：智能体组织化落地",
+    "event_key": "china-joint-stock-banks-agent-report-2026",
+    "ts": "2026-12-18T03:28:09.824358+00:00"
+  },
+  {
+    "title": "China's Top Express Delivery Giant SF Express Testing Morphi Robot in Warehouse",
+    "event_key": "sf-express-morphi-robot-warehouse-test-2026",
+    "ts": "2026-12-18T03:28:09.824359+00:00"
+  },
+  {
+    "title": "从造纸到卖纸，AI如何“接管”一条产业链？",
+    "event_key": "huatai-shunjie-paper-industry-llm-2026",
+    "ts": "2026-12-18T03:28:09.824361+00:00"
+  },
+  {
+    "title": "医疗AI走进诊室之后，医院竞争从比模型转向比平台 | 川观智库快讯",
+    "event_key": "huaxi-haip-hospital-ai-platform-whitepaper-2026",
+    "ts": "2026-12-18T03:28:09.824362+00:00"
+  },
+  {
+    "title": "从管好一件商品到运营3000家门店，Agent带来零售新解法",
+    "event_key": "laiyifen-volcengine-agent-3000-stores-2026",
+    "ts": "2026-12-18T03:28:09.824363+00:00"
+  },
+  {
+    "title": "导出 Word 复制标题 复制内容 备注信息： 从“能聊天”到“能办事”：山东移动助青岛",
+    "event_key": "qingdao-government-llm-platform-shandong-mobile-2026",
+    "ts": "2026-12-18T03:28:09.824365+00:00"
+  },
+  {
+    "title": "算力筑新基 智模兴齐鲁 山东移动打造四大行业模型赋能生产一线",
+    "event_key": "qingdao-government-llm-platform-shandong-mobile-2026",
+    "ts": "2026-12-18T03:28:09.824366+00:00"
+  },
+  {
+    "title": "聚焦“场景驱动”，探索智慧AI政务服务新路径——科技赋能，如皋“人工智能+政务服务”加速落地",
+    "event_key": "rugao-ai-government-service-platform-2026",
+    "ts": "2026-12-18T03:28:09.824367+00:00"
+  },
+  {
+    "title": "How operations teams use AWS Quick to achieve operational excellence",
+    "event_key": "aws-quick-operations-flows-2026",
+    "ts": "2026-12-18T03:28:09.824369+00:00"
+  },
+  {
+    "title": "京东健康即时零售大会：秒送覆盖超7亿用户，发布医药行业经营智能体Medwork",
+    "event_key": "jd-health-medwork-pharmacy-agent-2026",
+    "ts": "2026-12-18T03:28:09.824370+00:00"
+  },
+  {
+    "title": "Hippo Scales Service and Claims Thanks to Strada — Strada",
+    "event_key": "hippo-strada-claims-voice-agent-2026",
+    "ts": "2026-12-18T03:28:09.824372+00:00"
+  },
+  {
+    "title": "Gurley Leep Saves 425+ Hours a Month With Employee-Built AI Tools",
+    "event_key": "gurley-leep-employee-ai-tools-2026",
+    "ts": "2026-12-18T03:28:09.824373+00:00"
   }
 ]
