@@ -1,105 +1,5 @@
 [
   {
-    "title": "从炼钢到炼数，全球首个群体智能钢铁大模型在南钢规模商用，推动多场景数智价值释放 - 华为",
-    "event_key": "nangang-yuanye-steel-llm-scale-deployment-2026",
-    "ts": "2026-11-27T06:02:53.094153+00:00"
-  },
-  {
-    "title": "山东省工业和信息化厅 媒体聚焦 垂域大模型看山东｜让机器少等料、胶料少“过期”：轮胎厂来了位AI调度员",
-    "event_key": "sailun-sirui-huachen-tire-scheduling-llm-2026",
-    "ts": "2026-11-27T06:02:53.094155+00:00"
-  },
-  {
-    "title": "蚂蚁百灵医疗模型的取舍：不做最大的，做放得进医院的",
-    "event_key": "ant-bailing-medical-llm-open-source-124b-2026",
-    "ts": "2026-11-27T06:02:53.094156+00:00"
-  },
-  {
-    "title": "评测成绩亮眼，为何医疗大模型还走不进医院",
-    "event_key": "ant-bailing-medical-llm-open-source-124b-2026",
-    "ts": "2026-11-27T06:02:53.094158+00:00"
-  },
-  {
-    "title": "2026大鲸榜产业AI最强落地案例揭晓：21个案例入选，评选从公司榜转向案例榜。",
-    "event_key": "huxiu-dajingbang-21-industrial-ai-cases-2026",
-    "ts": "2026-11-27T06:02:53.094160+00:00"
-  },
-  {
-    "title": "武汉推动2.2万个智能体遍地开花，你知道的这些大厂都有它们的身影",
-    "event_key": "wuhan-22000-agents-deployment-2026",
-    "ts": "2026-11-27T06:02:53.094161+00:00"
-  },
-  {
-    "title": "Kitron Moves From RPA to AI Agents With IFS Loops",
-    "event_key": "kitron-ifs-loops-ai-agents-supply-chain-2026",
-    "ts": "2026-11-27T06:02:53.094163+00:00"
-  },
-  {
-    "title": "From wasp nests to unsafe poles: How AI is helping BT Group’s Openreach engineers in the field",
-    "event_key": "bt-openreach-engineer-buddy-copilot-agent-2026",
-    "ts": "2026-11-27T06:02:53.094165+00:00"
-  },
-  {
-    "title": "蚂蚁靠金融补贴、京东靠卖药兜底：大厂绕开医保的医疗AI试验",
-    "event_key": "ant-jd-medical-ai-bypass-insurance-2026",
-    "ts": "2026-11-27T06:02:53.094166+00:00"
-  },
-  {
-    "title": "AI医疗商业化进入深水区：医渡科技能否跑通医院与药企两端？-证券之星",
-    "event_key": "ant-jd-medical-ai-bypass-insurance-2026",
-    "ts": "2026-11-27T06:02:53.094168+00:00"
-  },
-  {
-    "title": "Only 5% of insurers and banks achieve AI agents maturity despite 59% adoption",
-    "event_key": "capgemini-financial-services-agentic-ai-maturity-2026",
-    "ts": "2026-11-27T06:02:53.094170+00:00"
-  },
-  {
-    "title": "Dell's AI agent gateway cut token use up to 76% in internal tests",
-    "event_key": "dell-agentic-data-gateway-token-cut-2026",
-    "ts": "2026-11-27T06:02:53.094171+00:00"
-  },
-  {
-    "title": "AI Customer Service Agent Pricing: Only 13 of 25 Products Could Be Budgeted From Public Terms - Everything-PR",
-    "event_key": "epr-ai-customer-service-agent-pricing-audit-2026",
-    "ts": "2026-11-27T06:02:53.094173+00:00"
-  },
-  {
-    "title": "Stanford Study Finds Ambient AI Can Automate Operating Room Documentation",
-    "event_key": "stanford-ambient-ai-operating-room-documentation-2026",
-    "ts": "2026-11-27T06:02:53.094174+00:00"
-  },
-  {
-    "title": "一家AI公司，为什么要死磕电话三年？",
-    "event_key": "whobot-ai-phone-digital-employee-2026",
-    "ts": "2026-11-27T06:02:53.094176+00:00"
-  },
-  {
-    "title": "AI入产线 制造变智造｜聚焦十项重点举措 推动产业高质量发展",
-    "event_key": "changsha-ai-manufacturing-integration-plan-2026",
-    "ts": "2026-11-27T06:02:53.094177+00:00"
-  },
-  {
-    "title": "AI重塑零售：电子价签背后的数据与产业链变量",
-    "event_key": "hanshuo-retail-ai-digital-twin-store-2026",
-    "ts": "2026-11-27T06:02:53.094178+00:00"
-  },
-  {
-    "title": "“AI新同事”如何赋能超大城市基层治理？——基层治理应用人工智能的首都实践",
-    "event_key": "beijing-ai-community-governance-practice-2026",
-    "ts": "2026-11-27T06:02:53.094180+00:00"
-  },
-  {
-    "title": "公积金智能化应用创新案例发布，支付宝参与共建",
-    "event_key": "alipay-housing-fund-ai-service-cases-2026",
-    "ts": "2026-11-27T06:02:53.094182+00:00"
-  },
-  {
-    "title": "Nestlé brings faster, AI-powered answers to consumers with Agentforce",
-    "event_key": "nestle-agentforce-consumer-service-2026",
-    "ts": "2026-11-27T06:02:53.094183+00:00"
-  },
-  {
     "title": "Agent 上车元年，支付宝造了一个行动座舱",
     "event_key": "alipay-vehicle-agent-3-launch-2026",
     "ts": "2026-11-29T04:53:55.005353+00:00"
@@ -1343,5 +1243,125 @@
     "title": "Gurley Leep Saves 425+ Hours a Month With Employee-Built AI Tools",
     "event_key": "gurley-leep-employee-ai-tools-2026",
     "ts": "2026-12-18T03:28:09.824373+00:00"
+  },
+  {
+    "title": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
+    "event_key": "horizon-journey-7p-hsd-launch-2026",
+    "ts": "2026-12-20T03:02:21.037049+00:00"
+  },
+  {
+    "title": "股票跌了氛围灯自动变绿！赛豆 AIVA ME7 首秀，豆包把整个生态塞进了座舱",
+    "event_key": "aiva-me7-doubao-cockpit-dual-engine-2026",
+    "ts": "2026-12-20T03:02:21.037052+00:00"
+  },
+  {
+    "title": "豆包大模型上车端侧，具身智能SUV来了",
+    "event_key": "aiva-me7-doubao-cockpit-dual-engine-2026",
+    "ts": "2026-12-20T03:02:21.037054+00:00"
+  },
+  {
+    "title": "豆包座舱双擎版实现车端大模型落地：车载AI竞速，多家车企押注AI原生座舱",
+    "event_key": "aiva-me7-doubao-cockpit-dual-engine-2026",
+    "ts": "2026-12-20T03:02:21.037055+00:00"
+  },
+  {
+    "title": "小鹏汽车成立图灵芯片独立公司极睿智芯，计划引入外部融资",
+    "event_key": "xpeng-turing-chip-spinoff-jirui-zhixin-2026",
+    "ts": "2026-12-20T03:02:21.037057+00:00"
+  },
+  {
+    "title": "小鹏把自家芯片分家了？新公司叫极睿智芯，还要卖给同行和机器人",
+    "event_key": "xpeng-turing-chip-spinoff-jirui-zhixin-2026",
+    "ts": "2026-12-20T03:02:21.037058+00:00"
+  },
+  {
+    "title": "国产CPU迎来重大突破！飞腾腾锐D3000M出货量破100万片",
+    "event_key": "phytium-d3000m-1m-shipments-2026",
+    "ts": "2026-12-20T03:02:21.037060+00:00"
+  },
+  {
+    "title": "韩国个人信息保护委员会出台智能眼镜隐私指南：建议配备拍摄提示灯和人脸模糊处理功能",
+    "event_key": "korea-pipc-smart-glasses-privacy-guide-2026",
+    "ts": "2026-12-20T03:02:21.037062+00:00"
+  },
+  {
+    "title": "Nvidia's RTX Spark Laptops Hit the Market as PC Chip Sector Enters Four-Way Battle",
+    "event_key": "nvidia-rtx-spark-laptop-launch-2026",
+    "ts": "2026-12-20T03:02:21.037064+00:00"
+  },
+  {
+    "title": "车机大模型“会聊天”却“办不准”，问题出在哪？",
+    "event_key": "cockpit-llm-execution-reliability-2026",
+    "ts": "2026-12-20T03:02:21.037066+00:00"
+  },
+  {
+    "title": "新股消息| 端侧AI芯片公司曦华科技通过港交所聆讯近三年收入强劲增长_新股要闻",
+    "event_key": "xihua-tech-hkex-listing-hearing-2026",
+    "ts": "2026-12-20T03:02:21.037067+00:00"
+  },
+  {
+    "title": "曦华科技通过港交所聆讯，有望成“端侧AI芯片第一股”",
+    "event_key": "xihua-tech-hkex-listing-hearing-2026",
+    "ts": "2026-12-20T03:02:21.037069+00:00"
+  },
+  {
+    "title": "徐直军预警：华为终端明后年面临暂时困难",
+    "event_key": "huawei-xuzhijun-terminal-difficulty-2026",
+    "ts": "2026-12-20T03:02:21.037071+00:00"
+  },
+  {
+    "title": "Samsung sets first-year sales target for smart glasses at 350,000 units, close to Meta's product",
+    "event_key": "samsung-intelligent-eyewear-350k-target-2026",
+    "ts": "2026-12-20T03:02:21.037072+00:00"
+  },
+  {
+    "title": "Samsung aims to sell 350,000 units of Intelligent Eyewear AI glasses",
+    "event_key": "samsung-intelligent-eyewear-350k-target-2026",
+    "ts": "2026-12-20T03:02:21.037073+00:00"
+  },
+  {
+    "title": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future",
+    "event_key": "apple-vision-pro-sales-scaleback-2026",
+    "ts": "2026-12-20T03:02:21.037075+00:00"
+  },
+  {
+    "title": "AI智能体杀入家庭，全屋智能牌局怎么变？对话萤石团队",
+    "event_key": "ezviz-ai-home-experience-center-hangzhou-2026",
+    "ts": "2026-12-20T03:02:21.037076+00:00"
+  },
+  {
+    "title": "中科曙光发布“端侧Agent全家桶”系列，重构智能体时代端侧算力",
+    "event_key": "sugon-edge-agent-workstation-series-2026",
+    "ts": "2026-12-20T03:02:21.037078+00:00"
+  },
+  {
+    "title": "AI眼镜卖爆了 为什么各大厂商不敢提及日活数据？",
+    "event_key": "ai-glasses-dau-retention-gap-2026",
+    "ts": "2026-12-20T03:02:21.037079+00:00"
+  },
+  {
+    "title": "799家机构调研澜起科技！“百镜大战”之中：谁在抢AI眼镜的入场券？",
+    "event_key": "ai-glasses-supply-chain-institutional-research-2026",
+    "ts": "2026-12-20T03:02:21.037081+00:00"
+  },
+  {
+    "title": "中国方案·全球价值｜2026金辑奖观察： 中国智能座舱跨入“整车智能体” 量产元年",
+    "event_key": "china-cockpit-agent-mass-production-2026",
+    "ts": "2026-12-20T03:02:21.037083+00:00"
+  },
+  {
+    "title": "AI Chip Crunch Threatens Mobile, PC Shipments in 2027, Analysts Say",
+    "event_key": "ai-chip-crunch-pc-phone-shipment-2027",
+    "ts": "2026-12-20T03:02:21.037085+00:00"
+  },
+  {
+    "title": "Screenless Glasses Account for 70% of Global XR Shipments as the Battle for the AI Entry Point Shifts From Screens to Ears",
+    "event_key": "idc-screenless-xr-70pct-q2-2026",
+    "ts": "2026-12-20T03:02:21.037086+00:00"
+  },
+  {
+    "title": "手机芯片市场变了：旗舰份额创新高 中低端出货量大降30%",
+    "event_key": "counterpoint-smartphone-soc-shipment-2026",
+    "ts": "2026-12-20T03:02:21.037087+00:00"
   }
 ]
