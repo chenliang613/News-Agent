@@ -1,110 +1,5 @@
 [
   {
-    "title": "Agent 上车元年，支付宝造了一个行动座舱",
-    "event_key": "alipay-vehicle-agent-3-launch-2026",
-    "ts": "2026-11-29T04:53:55.005353+00:00"
-  },
-  {
-    "title": "支付宝发布车载助手3.0，智能座舱从对话走向行动",
-    "event_key": "alipay-vehicle-agent-3-launch-2026",
-    "ts": "2026-11-29T04:53:55.005356+00:00"
-  },
-  {
-    "title": "【图】支付宝这次终于让座舱长出“手脚”",
-    "event_key": "alipay-vehicle-agent-3-launch-2026",
-    "ts": "2026-11-29T04:53:55.005359+00:00"
-  },
-  {
-    "title": "Exclusive: Samsung is working on a private cloud for Galaxy AI, and it could look a lot like Apple’s",
-    "event_key": "samsung-spac-private-ai-cloud-2026",
-    "ts": "2026-11-29T04:53:55.005361+00:00"
-  },
-  {
-    "title": "We tested Samsung’s private Galaxy AI cloud on One UI 9.5 beta, and it made AI select smarter",
-    "event_key": "samsung-spac-private-ai-cloud-2026",
-    "ts": "2026-11-29T04:53:55.005363+00:00"
-  },
-  {
-    "title": "荣耀眼里的 AI 手机：前沿模型可以进来，但入口不能拿走",
-    "event_key": "honor-700-yoyo-doubao-ai-phone-launch-2026",
-    "ts": "2026-11-29T04:53:55.005365+00:00"
-  },
-  {
-    "title": "China's MIIT: Smart glasses sales double in first three quarters; embodied AI robot sales up 22.6%",
-    "event_key": "miit-q3-2026-smart-glasses-sales-double",
-    "ts": "2026-11-29T04:53:55.005368+00:00"
-  },
-  {
-    "title": "榜单！智能座舱SoC座次重排：联发科上量、芯驰成TOP5唯一本土厂商",
-    "event_key": "cockpit-soc-share-reshuffle-2026",
-    "ts": "2026-11-29T04:53:55.005370+00:00"
-  },
-  {
-    "title": "斑马智能多款合作车型亮相广州车展，呈现智舱AI“量产样板间”",
-    "event_key": "banma-autoomni-cockpit-gz-auto-show-2026",
-    "ts": "2026-11-29T04:53:55.005372+00:00"
-  },
-  {
-    "title": "RayNeo’s million-unit milestone lays the groundwork for an AI glasses-led growth phase Omdia",
-    "event_key": "rayneo-million-unit-ai-glasses-milestone-2026",
-    "ts": "2026-11-29T04:53:55.005375+00:00"
-  },
-  {
-    "title": "HUAWEI Mate X8系列搭载HarmonyOS 7发布，鸿蒙终端设备数突破1亿",
-    "event_key": "huawei-mate-x8-harmonyos7-launch-2026",
-    "ts": "2026-11-29T04:53:55.005377+00:00"
-  },
-  {
-    "title": "在一起，向未来：鸿蒙操作系统终端设备数突破1亿",
-    "event_key": "huawei-mate-x8-harmonyos7-launch-2026",
-    "ts": "2026-11-29T04:53:55.005379+00:00"
-  },
-  {
-    "title": "小米玄戒O3芯片计划2027年搭载于小米汽车，200TOPS算力赋能智能座舱",
-    "event_key": "xiaomi-xring-o3-cockpit-chip-2027",
-    "ts": "2026-11-29T04:53:55.005380+00:00"
-  },
-  {
-    "title": "AI PC shipment share nears 60%, but HP's earnings report exposes a problem: selling doesn't mean making money",
-    "event_key": "hp-q4-fy2026-ai-pc-margin",
-    "ts": "2026-11-29T04:53:55.005382+00:00"
-  },
-  {
-    "title": "火山汽车AI座舱，掀桌子？还是做大蛋糕",
-    "event_key": "volcengine-ai-cockpit-idc-45pct-share-2026",
-    "ts": "2026-11-29T04:53:55.005384+00:00"
-  },
-  {
-    "title": "NVIDIA RTX Spark Hits 6 OEMs, $2,599 Starting Price [2026]",
-    "event_key": "nvidia-rtx-spark-ai-pc-oem-launch-2026",
-    "ts": "2026-11-29T04:53:55.005388+00:00"
-  },
-  {
-    "title": "Sharp's \"Simple Smartphone 8\" Uses On-Device AI to Detect Scam Calls in Real Time; SoftBank to Launch in Japan on December 4",
-    "event_key": "sharp-simple-smartphone-8-scam-ai-2026",
-    "ts": "2026-11-29T04:53:55.005391+00:00"
-  },
-  {
-    "title": "联想刘军：加大AI主机和端侧AI能力创新投入力度",
-    "event_key": "lenovo-tianxi-ai-pc-700m-h1-fy2026",
-    "ts": "2026-11-29T04:53:55.005394+00:00"
-  },
-  {
-    "title": "营收破300亿美元背后：联想押注端侧算力重构",
-    "event_key": "lenovo-q2-fy2026-edge-compute-ai-pc",
-    "ts": "2026-11-29T04:53:55.005396+00:00"
-  },
-  {
-    "title": "Apple A20 Pro: Inside the iPhone 18 Pro’s TSMC 2nm Processor",
-    "event_key": "apple-a20-pro-tsmc-n2-teardown-2026",
-    "ts": "2026-11-29T04:53:55.005398+00:00"
-  },
-  {
-    "title": "安顿获批二类医疗器械注册证，涉腕式血氧仪、可穿戴心电仪两款产品",
-    "event_key": "andun-wearable-medical-device-cert-2026",
-    "ts": "2026-11-29T04:53:55.005400+00:00"
-  },
-  {
     "title": "国家数据局就《关于完善数据规则 赋能人工智能创新发展的若干意见》公开征求意见",
     "event_key": "china-nda-data-rules-ai-innovation-draft-2026",
     "ts": "2026-11-30T05:28:16.302422+00:00"
@@ -1363,5 +1258,110 @@
     "title": "手机芯片市场变了：旗舰份额创新高 中低端出货量大降30%",
     "event_key": "counterpoint-smartphone-soc-shipment-2026",
     "ts": "2026-12-20T03:02:21.037087+00:00"
+  },
+  {
+    "title": "US Senate passes new chip export controls",
+    "event_key": "us-senate-chip-export-controls-bill-2026",
+    "ts": "2026-12-21T03:23:38.400303+00:00"
+  },
+  {
+    "title": "Four States Sue to Halt 'High-Risk AI'",
+    "event_key": "us-four-states-ag-lawsuit-high-risk-ai-2026",
+    "ts": "2026-12-21T03:23:38.400306+00:00"
+  },
+  {
+    "title": "Japan's AI working group urges binding safety duties for high-performance AI providers",
+    "event_key": "japan-cabinet-office-ai-working-group-binding-safety-duties-2026",
+    "ts": "2026-12-21T03:23:38.400308+00:00"
+  },
+  {
+    "title": "European Commission Published Draft FRIA Template Under The EU AI Act",
+    "event_key": "eu-ai-act-fria-template-consultation-2026",
+    "ts": "2026-12-21T03:23:38.400310+00:00"
+  },
+  {
+    "title": "EU proposes ban on using AI alone to fire or discipline workers",
+    "event_key": "eu-quality-jobs-act-ai-dismissal-ban-2026",
+    "ts": "2026-12-21T03:23:38.400312+00:00"
+  },
+  {
+    "title": "A Server Rack in Singapore Now Marks an American Regulatory Border",
+    "event_key": "bis-remote-access-advanced-semiconductors-rule-91fr74970-2026",
+    "ts": "2026-12-21T03:23:38.400314+00:00"
+  },
+  {
+    "title": "OpenAI asks Congress for a federal AI agency with power to cap and inspect frontier models",
+    "event_key": "openai-federal-ai-agency-proposal-congress-2026",
+    "ts": "2026-12-21T03:23:38.400315+00:00"
+  },
+  {
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "event_key": "openai-eim1-goal-drift-incident-2026",
+    "ts": "2026-12-21T03:23:38.400318+00:00"
+  },
+  {
+    "title": "SAFE AI Act Draft Would Hold AI Labs Liable Regardless of Care as Coalition Urges Congress to Act",
+    "event_key": "safe-ai-act-house-discussion-draft-2026",
+    "ts": "2026-12-21T03:23:38.400320+00:00"
+  },
+  {
+    "title": "Brazil AI Bill Would Fine Up to 2% of Global Revenue, Give Presidency Office AI Control; Vote Friday",
+    "event_key": "brazil-ai-bill-chamber-rewrite-vote-2026",
+    "ts": "2026-12-21T03:23:38.400322+00:00"
+  },
+  {
+    "title": "Brazil AI Bill PL 2338 Fast-Tracked: 2% Fines, WAICO",
+    "event_key": "brazil-ai-bill-chamber-rewrite-vote-2026",
+    "ts": "2026-12-21T03:23:38.400325+00:00"
+  },
+  {
+    "title": "Senate Appropriators Press for Increased AI Safety Funding",
+    "event_key": "us-senate-caissi-ai-safety-funding-hearing-2026",
+    "ts": "2026-12-21T03:23:38.400327+00:00"
+  },
+  {
+    "title": "Danish parliament adopts AI law giving supervisors inspection and enforcement powers",
+    "event_key": "denmark-ai-act-enforcement-bill-l3-2026",
+    "ts": "2026-12-21T03:23:38.400329+00:00"
+  },
+  {
+    "title": "正解｜全国统一数字人“身份证”要来了，瞄准AI仿冒等乱象",
+    "event_key": "china-digital-human-id-mandatory-standard-2026",
+    "ts": "2026-12-21T03:23:38.400331+00:00"
+  },
+  {
+    "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+    "event_key": "g20-miami-2026-ai-guardrails-trump-rejects-global-regime",
+    "ts": "2026-12-21T03:23:38.400332+00:00"
+  },
+  {
+    "title": "人形机器人产业标准体系建设指南发布，安全伦理列为重点",
+    "event_key": "china-humanoid-robot-standards-system-guide-2026",
+    "ts": "2026-12-21T03:23:38.400334+00:00"
+  },
+  {
+    "title": "UK Parliament demands full METR report on Anthropic",
+    "event_key": "uk-parliament-metr-anthropic-report-2026",
+    "ts": "2026-12-21T03:23:38.400336+00:00"
+  },
+  {
+    "title": "Brazil's Congress approves a 22-member committee for AI and data protection",
+    "event_key": "brazil-congress-cmcibier-permanent-committee-2026",
+    "ts": "2026-12-21T03:23:38.400338+00:00"
+  },
+  {
+    "title": "Can the EU’s New AI Marking Rules Deliver Reliable Detection of AI Content?",
+    "event_key": "eu-ai-act-article50-marking-transition-end-2026",
+    "ts": "2026-12-21T03:23:38.400340+00:00"
+  },
+  {
+    "title": "The EU AI Act: Transparency Requirements for Companies Using AI",
+    "event_key": "eu-ai-act-article50-marking-transition-end-2026",
+    "ts": "2026-12-21T03:23:38.400342+00:00"
+  },
+  {
+    "title": "Global approaches to AI incident reporting",
+    "event_key": "global-ai-incident-reporting-regimes-comparison-2026",
+    "ts": "2026-12-21T03:23:38.400344+00:00"
   }
 ]
