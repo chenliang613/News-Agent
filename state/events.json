@@ -1,125 +1,5 @@
 [
   {
-    "title": "国家数据局就《关于完善数据规则 赋能人工智能创新发展的若干意见》公开征求意见",
-    "event_key": "china-nda-data-rules-ai-innovation-draft-2026",
-    "ts": "2026-11-30T05:28:16.302422+00:00"
-  },
-  {
-    "title": "This California GOA report may shape frontier AI safety nationwide. Here are 5 big takeaways",
-    "event_key": "california-goa-frontier-ai-safety-report-2026",
-    "ts": "2026-11-30T05:28:16.302425+00:00"
-  },
-  {
-    "title": "Rep. Ted Lieu Carries an AI Kill Switch Bill Into House Democratic Leadership",
-    "event_key": "california-goa-frontier-ai-safety-report-2026",
-    "ts": "2026-11-30T05:28:16.302428+00:00"
-  },
-  {
-    "title": "AI committee in Australia presents 46 recommendations for AI governance",
-    "event_key": "australia-jscai-46-recommendations-2026",
-    "ts": "2026-11-30T05:28:16.302430+00:00"
-  },
-  {
-    "title": "Landmark AI report says Australia needs mandatory incident reporting, licensing framework and safeguards",
-    "event_key": "australia-jscai-46-recommendations-2026",
-    "ts": "2026-11-30T05:28:16.302432+00:00"
-  },
-  {
-    "title": "Tech giants face audits and disclosure under AI safety blueprint",
-    "event_key": "australia-jscai-46-recommendations-2026",
-    "ts": "2026-11-30T05:28:16.302434+00:00"
-  },
-  {
-    "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
-    "event_key": "triplay-rl-safety-alignment-acl-2026",
-    "ts": "2026-11-30T05:28:16.302436+00:00"
-  },
-  {
-    "title": "Accountability By Design: TRAI Proposes A New AI Governance Framework For Telecom Operators",
-    "event_key": "india-trai-ai-governance-draft-guidelines-2026",
-    "ts": "2026-11-30T05:28:16.302439+00:00"
-  },
-  {
-    "title": "从参与到主导 中国人工智能标准成体系出海",
-    "event_key": "samr-ai-international-standards-press-conference-2026",
-    "ts": "2026-11-30T05:28:16.302441+00:00"
-  },
-  {
-    "title": "我国牵头研制 29 项人工智能基础共性国际标准",
-    "event_key": "samr-ai-international-standards-press-conference-2026",
-    "ts": "2026-11-30T05:28:16.302443+00:00"
-  },
-  {
-    "title": "市场监管总局牵头制定78项人工智能国际标准 内容涉及“深度伪造”等共性风险",
-    "event_key": "samr-ai-international-standards-press-conference-2026",
-    "ts": "2026-11-30T05:28:16.302445+00:00"
-  },
-  {
-    "title": "市场监管总局：我国牵头制定的人工智能数据质量国际标准被欧盟采纳",
-    "event_key": "samr-ai-international-standards-press-conference-2026",
-    "ts": "2026-11-30T05:28:16.302447+00:00"
-  },
-  {
-    "title": "中国牵头推动全球首个生成式人工智能治理国际标准提案",
-    "event_key": "samr-ai-international-standards-press-conference-2026",
-    "ts": "2026-11-30T05:28:16.302448+00:00"
-  },
-  {
-    "title": "全球首发！中国构筑生成式AI全球治理新标准",
-    "event_key": "samr-ai-international-standards-press-conference-2026",
-    "ts": "2026-11-30T05:28:16.302450+00:00"
-  },
-  {
-    "title": "UK AISI Tests 55+ AI Models, Warns of Breach Risk [2026]",
-    "event_key": "uk-aisi-prerelease-testing-gemini4-argon-2026",
-    "ts": "2026-11-30T05:28:16.302452+00:00"
-  },
-  {
-    "title": "UK Police Facial Recognition Legal Framework 2026",
-    "event_key": "uk-home-office-facial-recognition-statutory-framework-2026",
-    "ts": "2026-11-30T05:28:16.302454+00:00"
-  },
-  {
-    "title": "2项医生助手标准来了！《医疗健康行业智能体通用技术要求》上新_医疗人工智能",
-    "event_key": "china-medical-agent-doctor-assistant-standards-2026",
-    "ts": "2026-11-30T05:28:16.302455+00:00"
-  },
-  {
-    "title": "US AI Safety Center Staff Asked to Report to the White House",
-    "event_key": "us-caissi-staff-report-white-house-2026",
-    "ts": "2026-11-30T05:28:16.302457+00:00"
-  },
-  {
-    "title": "EU AI Board will elect its chair for two years under new rules",
-    "event_key": "eu-ai-board-rules-of-procedure-chair-election-2026",
-    "ts": "2026-11-30T05:28:16.302459+00:00"
-  },
-  {
-    "title": "New York bans AI chatbot toys",
-    "event_key": "new-york-ai-chatbot-toys-ban-2026",
-    "ts": "2026-11-30T05:28:16.302461+00:00"
-  },
-  {
-    "title": "网络安全技术 生成式人工智能服务 安全基本要求",
-    "event_key": "china-gb-t-45654-2025-genai-security-baseline",
-    "ts": "2026-11-30T05:28:16.302463+00:00"
-  },
-  {
-    "title": "上海主攻国内产业优势赛道，聚力打造人工智能国际标准新高地",
-    "event_key": "shanghai-ai-international-standards-hub-2026",
-    "ts": "2026-11-30T05:28:16.302465+00:00"
-  },
-  {
-    "title": "Tracking the changing global AI regulatory landscape - Bird & Bird",
-    "event_key": "global-ai-regulatory-tracker-birdbird-2026",
-    "ts": "2026-11-30T05:28:16.302467+00:00"
-  },
-  {
-    "title": "FROM THE NOVEMBER ISSUE: Singapore backs AI-signed contracts, but liability is still open",
-    "event_key": "singapore-ai-agent-contract-liability-gap-2026",
-    "ts": "2026-11-30T05:28:16.302469+00:00"
-  },
-  {
     "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
     "event_key": "doubao-work-ai-colleague-feishu-launch-2026",
     "ts": "2026-12-04T12:20:48.407940+00:00"
@@ -1363,5 +1243,115 @@
     "title": "Global approaches to AI incident reporting",
     "event_key": "global-ai-incident-reporting-regimes-comparison-2026",
     "ts": "2026-12-21T03:23:38.400344+00:00"
+  },
+  {
+    "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+    "event_key": "zuora-agentcore-sagemaker-agentic-rl-traces-2026",
+    "ts": "2026-12-23T04:18:18.215870+00:00"
+  },
+  {
+    "title": "国家数据局综合司关于向社会公开征求《国家数据基础设施建设行动计划（公开征求意见稿）》意见的公告",
+    "event_key": "china-nda-data-infrastructure-action-plan-2026",
+    "ts": "2026-12-23T04:18:18.215873+00:00"
+  },
+  {
+    "title": "国家数据局：积极稳妥推进数据基础设施建设",
+    "event_key": "china-nda-data-infrastructure-action-plan-2026",
+    "ts": "2026-12-23T04:18:18.215875+00:00"
+  },
+  {
+    "title": "交通运输行业高质量数据集建设“百数争先”创新行动：分三批次组织实施，2027年先期启动约100个创新行动项目，实施周期原则上不超过1年 – 智慧城市行业分析",
+    "event_key": "mot-nda-transport-high-quality-dataset-100-projects-2027",
+    "ts": "2026-12-23T04:18:18.215876+00:00"
+  },
+  {
+    "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+    "event_key": "sap-aws-nova-forge-abap-ariba-posttraining-2026",
+    "ts": "2026-12-23T04:18:18.215878+00:00"
+  },
+  {
+    "title": "“湾数”高质量数据集（语料）服务平台矩阵上线：全国首个省级平台，构建“1+3+7+N”全链条服务体系",
+    "event_key": "guangdong-wanshu-dataset-platform-matrix-2026",
+    "ts": "2026-12-23T04:18:18.215880+00:00"
+  },
+  {
+    "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+    "event_key": "hec-futurelab-dexhoi-400hz-hand-data-2026",
+    "ts": "2026-12-23T04:18:18.215882+00:00"
+  },
+  {
+    "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+    "event_key": "aws-agentcore-dataset-generation-judge-calibration-2026",
+    "ts": "2026-12-23T04:18:18.215884+00:00"
+  },
+  {
+    "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+    "event_key": "us-data-center-local-moratorium-backlash-2026",
+    "ts": "2026-12-23T04:18:18.215886+00:00"
+  },
+  {
+    "title": "国内大手16社との実証で企業の暗黙知をAI資産に変える実装方法を体系化 『日本企業の暗黙知/社内データ AI-Ready化プロジェクト』",
+    "event_key": "stockmark-geniac-ai-ready-16-companies-2026",
+    "ts": "2026-12-23T04:18:18.215888+00:00"
+  },
+  {
+    "title": "宁波市公共数据资源整体授权运营机构遴选结果公示：宁波数据集团有限公司，授权运营期限3年",
+    "event_key": "ningbo-public-data-authorized-operation-selection-2026",
+    "ts": "2026-12-23T04:18:18.215890+00:00"
+  },
+  {
+    "title": "World's First Physical AI Entity Data Store Officially Launches in Beijing Yizhuang",
+    "event_key": "beijing-yizhuang-physical-ai-data-store-launch-2026",
+    "ts": "2026-12-23T04:18:18.215892+00:00"
+  },
+  {
+    "title": "【官方解读】从“数据可信”到“智能可信”，何为医保可信AI空间？",
+    "event_key": "china-nhsa-medical-insurance-trusted-ai-space-2026",
+    "ts": "2026-12-23T04:18:18.215894+00:00"
+  },
+  {
+    "title": "What’s new with Google Data Cloud",
+    "event_key": "google-data-cloud-bigquery-agentic-updates-2026",
+    "ts": "2026-12-23T04:18:18.215895+00:00"
+  },
+  {
+    "title": "A Framework for Anonymizing Unstructured Data",
+    "event_key": "meta-unstructured-data-anonymization-framework-2026",
+    "ts": "2026-12-23T04:18:18.215897+00:00"
+  },
+  {
+    "title": "厚労省・GeMJ、がん・難病の全ゲノム解析データの「プレ検索」を開始 本格解析は2027年4月の見込み",
+    "event_key": "japan-gemj-genome-data-pre-search-2026",
+    "ts": "2026-12-23T04:18:18.215899+00:00"
+  },
+  {
+    "title": "Newsweek Files Class Action Against OpenAI Over AI Training — First Lawsuit by a News Organization, Casting Shadow on SoftBank Group Shares",
+    "event_key": "newsweek-openai-training-copyright-class-action-2026",
+    "ts": "2026-12-23T04:18:18.215901+00:00"
+  },
+  {
+    "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+    "event_key": "newsweek-openai-training-copyright-class-action-2026",
+    "ts": "2026-12-23T04:18:18.215902+00:00"
+  },
+  {
+    "title": "Newsweek Seeks Class Certification in OpenAI Copyright Lawsuit",
+    "event_key": "newsweek-openai-training-copyright-class-action-2026",
+    "ts": "2026-12-23T04:18:18.215904+00:00"
+  },
+  {
+    "title": "Newsweek sues OpenAI over use of articles to train AI models",
+    "event_key": "newsweek-openai-training-copyright-class-action-2026",
+    "ts": "2026-12-23T04:18:18.215905+00:00"
+  },
+  {
+    "title": "Authors Guild Backs Introduction of the AI Fair Use Clarification Act",
+    "event_key": "us-ai-fair-use-certification-act-2026",
+    "ts": "2026-12-23T04:18:18.215908+00:00"
+  },
+  {
+    "title": "Zillow and NTREIS rewrite the rules on AI and listing data",
+    "event_key": "zillow-ntreis-ai-listing-data-license-2026",
+    "ts": "2026-12-23T04:18:18.215910+00:00"
   }
 ]
