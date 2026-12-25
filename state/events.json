@@ -1353,5 +1353,110 @@
     "title": "Zillow and NTREIS rewrite the rules on AI and listing data",
     "event_key": "zillow-ntreis-ai-listing-data-license-2026",
     "ts": "2026-12-23T04:18:18.215910+00:00"
+  },
+  {
+    "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+    "event_key": "aws-quick-agentic-bi-migration-launch-2026",
+    "ts": "2026-12-25T04:02:48.424587+00:00"
+  },
+  {
+    "title": "具身大脑之争，中联重科把模型装进挖掘机",
+    "event_key": "zoomlion-embodied-ai-excavator-deployment-2026",
+    "ts": "2026-12-25T04:02:48.424591+00:00"
+  },
+  {
+    "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+    "event_key": "saic-vw-adas-testcase-agent-epai-2026",
+    "ts": "2026-12-25T04:02:48.424593+00:00"
+  },
+  {
+    "title": "AI进车企车间什么能做，什么不能做？",
+    "event_key": "saic-vw-adas-testcase-agent-epai-2026",
+    "ts": "2026-12-25T04:02:48.424595+00:00"
+  },
+  {
+    "title": "北大国际医生落地：普通人看病的难题，有了一站式答案",
+    "event_key": "pingan-beida-international-doctor-launch-2026",
+    "ts": "2026-12-25T04:02:48.424597+00:00"
+  },
+  {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "event_key": "anthropic-internal-agents-metr-evaluation-2026",
+    "ts": "2026-12-25T04:02:48.424599+00:00"
+  },
+  {
+    "title": "Anthropic’s 43K internal AI agents create gridlock as automated bureaucracy expands",
+    "event_key": "anthropic-internal-agents-metr-evaluation-2026",
+    "ts": "2026-12-25T04:02:48.424601+00:00"
+  },
+  {
+    "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+    "event_key": "wps-lingxi-2-0-office-cli-launch-2026",
+    "ts": "2026-12-25T04:02:48.424604+00:00"
+  },
+  {
+    "title": "直接跑通 CUDA编译器！5大难题盲测国产Agent对标Anthropic真实工作能力，结果出乎意料",
+    "event_key": "tmtpost-ai-agent-productivity-blind-test-2026",
+    "ts": "2026-12-25T04:02:48.424606+00:00"
+  },
+  {
+    "title": "产业智能体系列 | Andercore：一个由五代传承的制造业家族打造的AI跨境工业品B2B平台",
+    "event_key": "andercore-ai-crossborder-industrial-b2b-2026",
+    "ts": "2026-12-25T04:02:48.424608+00:00"
+  },
+  {
+    "title": "广州打造“穗智政”中枢",
+    "event_key": "guangzhou-suizhizheng-gov-ai-hub-2026",
+    "ts": "2026-12-25T04:02:48.424610+00:00"
+  },
+  {
+    "title": "广州打造“穗智政”中枢 政务人工智能落地场景超110个",
+    "event_key": "guangzhou-suizhizheng-gov-ai-hub-2026",
+    "ts": "2026-12-25T04:02:48.424612+00:00"
+  },
+  {
+    "title": "从Token消耗到算力回报，全球金融业的平安样本",
+    "event_key": "pingan-token-cost-efficiency-2026",
+    "ts": "2026-12-25T04:02:48.424614+00:00"
+  },
+  {
+    "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+    "event_key": "hpe-aws-quick-multicloud-finops-2026",
+    "ts": "2026-12-25T04:02:48.424616+00:00"
+  },
+  {
+    "title": "AI融入全链条 长虹探索制造业智能化转型路径",
+    "event_key": "changhong-ai-manufacturing-full-chain-2026",
+    "ts": "2026-12-25T04:02:48.424618+00:00"
+  },
+  {
+    "title": "不想差距越拉越大，农商行发力布局智能体",
+    "event_key": "rural-banks-agent-adoption-2026",
+    "ts": "2026-12-25T04:02:48.424620+00:00"
+  },
+  {
+    "title": "智能体驶入产业深水区：流程闭环成2027分水岭，组织力决定生产力",
+    "event_key": "baidu-cloud-xiaoda-agent-launch-2026",
+    "ts": "2026-12-25T04:02:48.424622+00:00"
+  },
+  {
+    "title": "海报观察丨这一年，山东AI走到了哪一步？",
+    "event_key": "shandong-ai-industry-2026-review",
+    "ts": "2026-12-25T04:02:48.424624+00:00"
+  },
+  {
+    "title": "Anthropic reports 100x AI agent spend growth as R&D automation reaches management level",
+    "event_key": "anthropic-rd-automation-index-2026",
+    "ts": "2026-12-25T04:02:48.424626+00:00"
+  },
+  {
+    "title": "PGi Partners with Denodo and Tableau to Tackle AI Agent Adoption and Data Governance Challenges in Manufacturing",
+    "event_key": "pgi-denodo-tableau-manufacturing-ai-governance-2026",
+    "ts": "2026-12-25T04:02:48.424628+00:00"
+  },
+  {
+    "title": "HII, GrayMatter Robotics Deploy AI-Powered Blasting System at Ingalls Shipyard",
+    "event_key": "hii-graymatter-ingalls-ai-blasting-deployment-2026",
+    "ts": "2026-12-25T04:02:48.424630+00:00"
   }
 ]
