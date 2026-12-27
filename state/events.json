@@ -1,105 +1,5 @@
 [
   {
-    "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-    "event_key": "doubao-work-ai-colleague-feishu-launch-2026",
-    "ts": "2026-12-04T12:20:48.407940+00:00"
-  },
-  {
-    "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
-    "event_key": "doubao-work-ai-colleague-feishu-launch-2026",
-    "ts": "2026-12-04T12:20:48.407943+00:00"
-  },
-  {
-    "title": "航空工业打磨领域迎来“AI工匠”_中国经济网——国家经济门户",
-    "event_key": "aviation-polishing-industrial-agent-zhuizhi-2026",
-    "ts": "2026-12-04T12:20:48.407945+00:00"
-  },
-  {
-    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "event_key": "openai-salesforce-partnership-expansion-2026",
-    "ts": "2026-12-04T12:20:48.407947+00:00"
-  },
-  {
-    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-    "event_key": "jio-accenture-enterprise-ai-jv-2026",
-    "ts": "2026-12-04T12:20:48.407949+00:00"
-  },
-  {
-    "title": "邮储银行AI治理纳入董事会层面，Token日消耗超1000亿、远超预期",
-    "event_key": "psbc-ai-governance-board-token-100b-2026",
-    "ts": "2026-12-04T12:20:48.407951+00:00"
-  },
-  {
-    "title": "Walmart AI in Grocery: Sparky, Agents and Retail Media",
-    "event_key": "walmart-sparky-agent-gateway-q3-fy27-2026",
-    "ts": "2026-12-04T12:20:48.407953+00:00"
-  },
-  {
-    "title": "民生银行智能体的攻与守：交予每个人，同时要做“体检”和发“工牌”",
-    "event_key": "minsheng-bank-agent-identity-permission-2026",
-    "ts": "2026-12-04T12:20:48.407955+00:00"
-  },
-  {
-    "title": "本地生活商家拥抱AI：从单点试跑，到经营全链路应用",
-    "event_key": "meituan-miaoshou-local-life-ai-agent-2026",
-    "ts": "2026-12-04T12:20:48.407958+00:00"
-  },
-  {
-    "title": "来，听一听南京“政府数字员工”怎样年终述职！",
-    "event_key": "nanjing-government-digital-employee-roadshow-2026",
-    "ts": "2026-12-04T12:20:48.407960+00:00"
-  },
-  {
-    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-    "event_key": "intuit-openai-nightfalcon-security-agent-2026",
-    "ts": "2026-12-04T12:20:48.407961+00:00"
-  },
-  {
-    "title": "阿里在县级医院免费部署主动脉预警AI 已筛查9.3万人次",
-    "event_key": "alibaba-aorta-ai-county-hospital-screening-2026",
-    "ts": "2026-12-04T12:20:48.407963+00:00"
-  },
-  {
-    "title": "Indosat deploys agentic AI and digital twins across 55,000 network sites",
-    "event_key": "indosat-agentic-ai-digital-twin-55000-sites-2026",
-    "ts": "2026-12-04T12:20:48.407965+00:00"
-  },
-  {
-    "title": "踏歌智行赵斌：矿区无人驾驶部署量近千台，单矿部署量近400台",
-    "event_key": "tage-zhixing-mining-autonomous-truck-deployment-2026",
-    "ts": "2026-12-04T12:20:48.407966+00:00"
-  },
-  {
-    "title": "政务交通能源数字人智能体落地，从知识库搭建到私有化部署全覆盖",
-    "event_key": "shiyou-bota-digital-human-agent-deployment-2026",
-    "ts": "2026-12-04T12:20:48.407968+00:00"
-  },
-  {
-    "title": "LoanPro to Show AWS re:Invent Crowd an AI Agent That Lets Past-Due Borrowers Choose a Hardship Plan and Pay in One Chat",
-    "event_key": "loanpro-agentcore-payments-hardship-agent-2026",
-    "ts": "2026-12-04T12:20:48.407970+00:00"
-  },
-  {
-    "title": "【IC风云榜候选企业79】芯华章：以智能体驱动EDA平台筑牢国产验证底座，加速芯片设计效率跃升",
-    "event_key": "x-epic-eda-agent-verification-deployment-2026",
-    "ts": "2026-12-04T12:20:48.407972+00:00"
-  },
-  {
-    "title": "与国外AI厂商打造金融专用大模型，KakaoBank明确加大AI投入",
-    "event_key": "kakaobank-mistral-finance-llm-2026",
-    "ts": "2026-12-04T12:20:48.407973+00:00"
-  },
-  {
-    "title": "AI客服承诺千元赠品未兑现，商家以“AI说了不算”回应引发电商售后责任争议",
-    "event_key": "douyin-ai-customer-service-promise-dispute-2026",
-    "ts": "2026-12-04T12:20:48.407975+00:00"
-  },
-  {
-    "title": "Momentic builds software tests that adapt as products change",
-    "event_key": "momentic-ai-qa-agent-self-maintaining-tests-2026",
-    "ts": "2026-12-04T12:20:48.407977+00:00"
-  },
-  {
     "title": "Qualcomm's Firewheel AI coprocessor hits phone thermal limits in 86 seconds",
     "event_key": "qualcomm-firewheel-ai-coprocessor-mwc-2027",
     "ts": "2026-12-06T05:04:59.661421+00:00"
@@ -1458,5 +1358,140 @@
     "title": "HII, GrayMatter Robotics Deploy AI-Powered Blasting System at Ingalls Shipyard",
     "event_key": "hii-graymatter-ingalls-ai-blasting-deployment-2026",
     "ts": "2026-12-25T04:02:48.424630+00:00"
+  },
+  {
+    "title": "舱驾一体谈了十年之后，第一款真正的量产车诞生——15万级",
+    "event_key": "horizon-star6p-chery-fulwin-t9l-cockpit-driving-mass-production-2026",
+    "ts": "2026-12-27T03:43:24.994167+00:00"
+  },
+  {
+    "title": "Dutch court orders Meta to halt smart glasses sales over privacy concerns",
+    "event_key": "dutch-court-meta-glasses-sales-ban-2026",
+    "ts": "2026-12-27T03:43:24.994170+00:00"
+  },
+  {
+    "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns - ABC News",
+    "event_key": "dutch-court-meta-glasses-sales-ban-2026",
+    "ts": "2026-12-27T03:43:24.994172+00:00"
+  },
+  {
+    "title": "Samsung Exynos 2700 Is Official With 50% Better AI Efficiency, 40% GPU Efficiency",
+    "event_key": "samsung-exynos-2700-launch-2026",
+    "ts": "2026-12-27T03:43:24.994173+00:00"
+  },
+  {
+    "title": "Samsung Launches Exynos 2700: New 2nm Chip Expected to Power Galaxy S27 Series",
+    "event_key": "samsung-exynos-2700-launch-2026",
+    "ts": "2026-12-27T03:43:24.994175+00:00"
+  },
+  {
+    "title": "Samsung Announces Exynos 2700 2nm Chip With 33% Faster GPU, Side-by-Side Cooling, and UFS 5.0 Support",
+    "event_key": "samsung-exynos-2700-launch-2026",
+    "ts": "2026-12-27T03:43:24.994177+00:00"
+  },
+  {
+    "title": "韩国AI眼镜厂商Seerslab破产，相关技术资产被拍卖",
+    "event_key": "seerslab-bankruptcy-asset-auction-2026",
+    "ts": "2026-12-27T03:43:24.994179+00:00"
+  },
+  {
+    "title": "卖三副退一副，退掉的AI眼镜流向了哪里？",
+    "event_key": "ai-glasses-high-return-rate-2026",
+    "ts": "2026-12-27T03:43:24.994181+00:00"
+  },
+  {
+    "title": "智能眼镜未放量就遇冷？不，只是大家不要没屏幕的了_澎湃号·湃客_澎湃新闻-The Paper",
+    "event_key": "idc-smart-glasses-q3-2026-shipment-decline",
+    "ts": "2026-12-27T03:43:24.994183+00:00"
+  },
+  {
+    "title": "“百镜大战”的2026年：市场增长承压，争议接踵而至-手机金融界",
+    "event_key": "idc-smart-glasses-q3-2026-shipment-decline",
+    "ts": "2026-12-27T03:43:24.994185+00:00"
+  },
+  {
+    "title": "IDC：第三季度全球智能眼镜出货408.5万台，同比下降7.9%",
+    "event_key": "idc-smart-glasses-q3-2026-shipment-decline",
+    "ts": "2026-12-27T03:43:24.994187+00:00"
+  },
+  {
+    "title": "长安与英特尔联合发布AI座舱方案，无网环境下功能依然在线",
+    "event_key": "changan-intel-ai-box-ultra-cockpit-launch-2026",
+    "ts": "2026-12-27T03:43:24.994188+00:00"
+  },
+  {
+    "title": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
+    "event_key": "openharmony-1-35b-devices-nearlink-380m-2026",
+    "ts": "2026-12-27T03:43:24.994190+00:00"
+  },
+  {
+    "title": "海思星闪Mesh正式开放！37个候选信道：干扰下中断时长仅为传统Mesh的1/8",
+    "event_key": "openharmony-1-35b-devices-nearlink-380m-2026",
+    "ts": "2026-12-27T03:43:24.994192+00:00"
+  },
+  {
+    "title": "海思星闪Mesh正式开放：主打统一组网、调度和时间三大特性",
+    "event_key": "openharmony-1-35b-devices-nearlink-380m-2026",
+    "ts": "2026-12-27T03:43:24.994193+00:00"
+  },
+  {
+    "title": "LPDDR6进入汽车市场，距离规模化上车还有多远？",
+    "event_key": "micron-automotive-lpddr6-samples-2026",
+    "ts": "2026-12-27T03:43:24.994195+00:00"
+  },
+  {
+    "title": "You’ll Need to Update Your Phone More Often Now",
+    "event_key": "ai-driven-mobile-os-patch-cycle-shift-2026",
+    "ts": "2026-12-27T03:43:24.994197+00:00"
+  },
+  {
+    "title": "从端侧算力到民生场景，国科微AI芯片产业化提速",
+    "event_key": "goke-micro-gk-npu-4-0-edge-ai-2026",
+    "ts": "2026-12-27T03:43:24.994198+00:00"
+  },
+  {
+    "title": "When \"Token Freedom\" Becomes a New Pain Point, End-Side Computing Power Hosts Are Seizing Developers' Desktops",
+    "event_key": "amechi-csdn-amd-developer-ai-host-2026",
+    "ts": "2026-12-27T03:43:24.994200+00:00"
+  },
+  {
+    "title": "DIGITIMES预计2027年全球AI眼镜出货量达2540万副，同比增长约61%",
+    "event_key": "digitimes-ai-glasses-shipment-forecast-2027",
+    "ts": "2026-12-27T03:43:24.994201+00:00"
+  },
+  {
+    "title": "中国PC市场“老二”易主：超过苹果、华为，第三季度出货110万台",
+    "event_key": "omdia-china-pc-q3-2026-shipments",
+    "ts": "2026-12-27T03:43:24.994203+00:00"
+  },
+  {
+    "title": "Omdia：三季度中国大陆PC出货量同比下降 9%，2027年或再降14%",
+    "event_key": "omdia-china-pc-q3-2026-shipments",
+    "ts": "2026-12-27T03:43:24.994204+00:00"
+  },
+  {
+    "title": "美国PC市场整体下滑13.6% 苹果低价笔记本逆势推动其出货量增长8.9%",
+    "event_key": "omdia-us-pc-q3-2026-apple-share",
+    "ts": "2026-12-27T03:43:24.994206+00:00"
+  },
+  {
+    "title": "端侧大模型上车，座舱开始懂情绪",
+    "event_key": "changan-tianshu-ai-box-deepal-l06-production-2026",
+    "ts": "2026-12-27T03:43:24.994208+00:00"
+  },
+  {
+    "title": "HUMAIN and Qualcomm Unveil Horizon Ultra: A New Era for On-Device AI PCs",
+    "event_key": "humain-qualcomm-horizon-ultra-ai-pc-2026",
+    "ts": "2026-12-27T03:43:24.994209+00:00"
+  },
+  {
+    "title": "存储芯片涨价推高手机成本，Omdia预计2026年全球智能手机出货量下降13.9%",
+    "event_key": "omdia-2026-smartphone-shipment-memory-cost",
+    "ts": "2026-12-27T03:43:24.994211+00:00"
+  },
+  {
+    "title": "從全球細分冠軍到端側AI芯片新勢力，曦華科技(06155.HK)如何謀局？",
+    "event_key": "xihua-tech-hkex-ipo-2026",
+    "ts": "2026-12-27T03:43:24.994213+00:00"
   }
 ]
