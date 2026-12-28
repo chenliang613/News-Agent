@@ -1,130 +1,5 @@
 [
   {
-    "title": "Qualcomm's Firewheel AI coprocessor hits phone thermal limits in 86 seconds",
-    "event_key": "qualcomm-firewheel-ai-coprocessor-mwc-2027",
-    "ts": "2026-12-06T05:04:59.661421+00:00"
-  },
-  {
-    "title": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming - GSMArena.com news",
-    "event_key": "qualcomm-firewheel-ai-coprocessor-mwc-2027",
-    "ts": "2026-12-06T05:04:59.661424+00:00"
-  },
-  {
-    "title": "Qualcomm will announce AI companion chip for Android phones at MWC, bringing huge AI boost",
-    "event_key": "qualcomm-firewheel-ai-coprocessor-mwc-2027",
-    "ts": "2026-12-06T05:04:59.661425+00:00"
-  },
-  {
-    "title": "Qualcomm to Unveil AI Coprocessor for Phones and Tablets at MWC 2027",
-    "event_key": "qualcomm-firewheel-ai-coprocessor-mwc-2027",
-    "ts": "2026-12-06T05:04:59.661427+00:00"
-  },
-  {
-    "title": "Qualcomm Will Unveil a Dedicated Mobile AI Coprocessor at MWC 2027 - Andro-News",
-    "event_key": "qualcomm-firewheel-ai-coprocessor-mwc-2027",
-    "ts": "2026-12-06T05:04:59.661428+00:00"
-  },
-  {
-    "title": "高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里",
-    "event_key": "qualcomm-firewheel-ai-coprocessor-mwc-2027",
-    "ts": "2026-12-06T05:04:59.661430+00:00"
-  },
-  {
-    "title": "高通要出独立AI芯片！苹果联发科已加码，手机真需要跑千亿大模型？",
-    "event_key": "qualcomm-firewheel-ai-coprocessor-mwc-2027",
-    "ts": "2026-12-06T05:04:59.661432+00:00"
-  },
-  {
-    "title": "中国工业互联网研究院启动端侧智能评测服务",
-    "event_key": "china-aii-edge-intelligence-evaluation-service-2026",
-    "ts": "2026-12-06T05:04:59.661434+00:00"
-  },
-  {
-    "title": "SPECS AR Glasses Begin Shipping: A New Kind of Computing Has Arrived",
-    "event_key": "snap-specs-ar-glasses-shipping-2026",
-    "ts": "2026-12-06T05:04:59.661436+00:00"
-  },
-  {
-    "title": "Snap confirms initial shipments of Specs glasses",
-    "event_key": "snap-specs-ar-glasses-shipping-2026",
-    "ts": "2026-12-06T05:04:59.661438+00:00"
-  },
-  {
-    "title": "Google rolls out faster voice and translation models ahead of smart glasses launch",
-    "event_key": "google-gemini4-live-smart-glasses-launch-2026",
-    "ts": "2026-12-06T05:04:59.661440+00:00"
-  },
-  {
-    "title": "Samsung AI Glasses Sell Out Before Launch as Cheating Concerns Grow",
-    "event_key": "google-gemini4-live-smart-glasses-launch-2026",
-    "ts": "2026-12-06T05:04:59.661442+00:00"
-  },
-  {
-    "title": "华为召开鸿蒙生态集体大功连表彰大会：终端设备破1.03亿台，开源鸿蒙覆盖14.8亿物联网设备",
-    "event_key": "harmonyos-103m-devices-award-ceremony-2026",
-    "ts": "2026-12-06T05:04:59.661443+00:00"
-  },
-  {
-    "title": "折叠 超薄 无感交互 智能终端竞逐“新形态”",
-    "event_key": "harmonyos-103m-devices-award-ceremony-2026",
-    "ts": "2026-12-06T05:04:59.661445+00:00"
-  },
-  {
-    "title": "Apple Intelligence features for China scheduled for December public release",
-    "event_key": "apple-intelligence-china-ios27-3-launch-2026",
-    "ts": "2026-12-06T05:04:59.661447+00:00"
-  },
-  {
-    "title": "这个 299 美元的「钥匙扣」，可能是明年最有趣的 AI 硬件 | AI 器物志",
-    "event_key": "meta-muse-charm-launch-2026",
-    "ts": "2026-12-06T05:04:59.661448+00:00"
-  },
-  {
-    "title": "终端AI不只拼模型：HarmonyOS 7如何将小艺升级为系统级Agent",
-    "event_key": "harmonyos7-xiaoyi-system-agent-2026",
-    "ts": "2026-12-06T05:04:59.661450+00:00"
-  },
-  {
-    "title": "SAG: Global AI Smart Glasses Shipments Grew 20% YoY in Q3 2026; Meta Seized 82% Share as SAG Lowers Market Forecasts - Smart Analytics Global",
-    "event_key": "sag-ai-smart-glasses-q3-2026-shipments",
-    "ts": "2026-12-06T05:04:59.661452+00:00"
-  },
-  {
-    "title": "百元光波导、30多克整机，深圳AI眼镜产业链「卷」向澳门AIE",
-    "event_key": "shenzhen-ai-glasses-chain-macau-aie-2026",
-    "ts": "2026-12-06T05:04:59.661454+00:00"
-  },
-  {
-    "title": "TrendForce称2026年全球AR眼镜出货量将达131万台，2030年有望增至3211万台",
-    "event_key": "trendforce-ar-glasses-shipment-forecast-2026",
-    "ts": "2026-12-06T05:04:59.661456+00:00"
-  },
-  {
-    "title": "HardKr Exclusive: Edge-Side AI Chip Startup Secures Over 2 Billion Yuan Funding in Half a Year with Shipments Surpassing 10 Million Units",
-    "event_key": "innovision-edge-ai-chip-series-c-2026",
-    "ts": "2026-12-06T05:04:59.661457+00:00"
-  },
-  {
-    "title": "Meta considers smartphone and 'constellation' of other AI devices",
-    "event_key": "meta-muse-constellation-smartphone-2026",
-    "ts": "2026-12-06T05:04:59.661459+00:00"
-  },
-  {
-    "title": "Samsung reportedly plans Galaxy AI subscription as paid mobile AI nears",
-    "event_key": "samsung-galaxy-ai-premium-subscription-2026",
-    "ts": "2026-12-06T05:04:59.661461+00:00"
-  },
-  {
-    "title": "Omdia：全球智能头显出货量2030年将达6000万部",
-    "event_key": "omdia-smart-headset-shipment-forecast-2030",
-    "ts": "2026-12-06T05:04:59.661462+00:00"
-  },
-  {
-    "title": "Mercedes is bringing AI glasses into the driving experience, but not every state is on board",
-    "event_key": "mercedes-meta-ai-glasses-cockpit-integration-2027",
-    "ts": "2026-12-06T05:04:59.661464+00:00"
-  },
-  {
     "title": "Trump orders US government to cut ties with Anthropic; Hegseth declares supply chain 'risk' - ABC News",
     "event_key": "trump-anthropic-supply-chain-risk-designation-2026",
     "ts": "2026-12-07T05:30:44.503171+00:00"
@@ -1493,5 +1368,140 @@
     "title": "從全球細分冠軍到端側AI芯片新勢力，曦華科技(06155.HK)如何謀局？",
     "event_key": "xihua-tech-hkex-ipo-2026",
     "ts": "2026-12-27T03:43:24.994213+00:00"
+  },
+  {
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "event_key": "google-gemini-cryptanalysis-safeguards-2026",
+    "ts": "2026-12-28T04:05:04.467854+00:00"
+  },
+  {
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "event_key": "google-gemini-cryptanalysis-safeguards-2026",
+    "ts": "2026-12-28T04:05:04.467857+00:00"
+  },
+  {
+    "title": "酝酿三年，中国《人工智能法》走向审议",
+    "event_key": "china-ai-law-draft-npc-review-2026",
+    "ts": "2026-12-28T04:05:04.467859+00:00"
+  },
+  {
+    "title": "AI法草案上会：从“政策框架”到“国家法律”，通信业为何是最先受影响的一环",
+    "event_key": "china-ai-law-draft-npc-review-2026",
+    "ts": "2026-12-28T04:05:04.467861+00:00"
+  },
+  {
+    "title": "Japan’s prime minister orders faster work on bill to make AI providers report serious incidents",
+    "event_key": "japan-ai-act-incident-reporting-bill-2026",
+    "ts": "2026-12-28T04:05:04.467863+00:00"
+  },
+  {
+    "title": "South Korea’s AI Safety Institute tested 42 models, none before release, parliamentary report says",
+    "event_key": "korea-nars-ai-safety-institute-report-2026",
+    "ts": "2026-12-28T04:05:04.467864+00:00"
+  },
+  {
+    "title": "India asks who pays when an AI agent oversteps",
+    "event_key": "india-meity-ai-regulation-consultation-paper-2026",
+    "ts": "2026-12-28T04:05:04.467866+00:00"
+  },
+  {
+    "title": "AI regulation paper: Industry, analysts have mixed reactions",
+    "event_key": "india-meity-ai-regulation-consultation-paper-2026",
+    "ts": "2026-12-28T04:05:04.467868+00:00"
+  },
+  {
+    "title": "国家卫健委发布多项新标准，事关医疗AI场景分类、安全治理、核心数据集_医疗人工智能",
+    "event_key": "china-nhc-medical-ai-safety-governance-standards-2026",
+    "ts": "2026-12-28T04:05:04.467870+00:00"
+  },
+  {
+    "title": "Ukraine backs AI that drafts traffic rulings, though judges’ ethics guidance says it may not propose outcomes",
+    "event_key": "ukraine-ai-judge-traffic-rulings-pilot-2026",
+    "ts": "2026-12-28T04:05:04.467872+00:00"
+  },
+  {
+    "title": "Brazil's AI bill can wait. So can the bill for training data",
+    "event_key": "brazil-ai-bill-2338-2023-vote-postponed-2027",
+    "ts": "2026-12-28T04:05:04.467873+00:00"
+  },
+  {
+    "title": "Brazil delays artificial intelligence bill until February as copyright and oversight talks reopen",
+    "event_key": "brazil-ai-bill-2338-2023-vote-postponed-2027",
+    "ts": "2026-12-28T04:05:04.467875+00:00"
+  },
+  {
+    "title": "China vows countermeasures after US Congress passes AI chip export law",
+    "event_key": "us-export-controls-modernization-act-2026",
+    "ts": "2026-12-28T04:05:04.467877+00:00"
+  },
+  {
+    "title": "The New York Times. . The House on Monday overwhelmingly gave final approval to legislation aimed at tightening U.S. semiconductor export controls, sending the measure to President Trump in a sign of bipartisan alarm in Congress over China’s ability to access advanced chips needed to train A.I. models. https://nytimes.visitlink.me/kmXUdK",
+    "event_key": "us-export-controls-modernization-act-2026",
+    "ts": "2026-12-28T04:05:04.467879+00:00"
+  },
+  {
+    "title": "Congress Clears AI Chip Curbs Barring Top Processors From Chinese Military Firms",
+    "event_key": "us-export-controls-modernization-act-2026",
+    "ts": "2026-12-28T04:05:04.467880+00:00"
+  },
+  {
+    "title": "Can Nvidia sell AI chips to China? H200 and Blackwell rules",
+    "event_key": "us-export-controls-modernization-act-2026",
+    "ts": "2026-12-28T04:05:04.467882+00:00"
+  },
+  {
+    "title": "Trump won't sign chip export bill but lets it become law",
+    "event_key": "us-export-controls-modernization-act-2026",
+    "ts": "2026-12-28T04:05:04.467883+00:00"
+  },
+  {
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "event_key": "us-export-controls-modernization-act-2026",
+    "ts": "2026-12-28T04:05:04.467885+00:00"
+  },
+  {
+    "title": "How AI chip curbs led to the Export Controls Modernization Act",
+    "event_key": "us-export-controls-modernization-act-2026",
+    "ts": "2026-12-28T04:05:04.467887+00:00"
+  },
+  {
+    "title": "《网络安全技术 人工智能应用安全 教育》国家标准化指导性技术文件公开征求意见",
+    "event_key": "tc260-ai-application-security-education-standard-2026",
+    "ts": "2026-12-28T04:05:04.467888+00:00"
+  },
+  {
+    "title": "Govt has no immediate plans for comprehensive regulatory framework for AI, says IT ministry | India News",
+    "event_key": "india-meity-no-comprehensive-ai-law-lok-sabha-2026",
+    "ts": "2026-12-28T04:05:04.467890+00:00"
+  },
+  {
+    "title": "Govt has no immediate plan to introduce comprehensive AI law in India: MoS Meity",
+    "event_key": "india-meity-no-comprehensive-ai-law-lok-sabha-2026",
+    "ts": "2026-12-28T04:05:04.467891+00:00"
+  },
+  {
+    "title": "White House Issues New Cybersecurity Memorandum Addressing AI-Enabled Threats",
+    "event_key": "us-nspm-19-ai-cybersecurity-memo-2026",
+    "ts": "2026-12-28T04:05:04.467893+00:00"
+  },
+  {
+    "title": "Trump Team Says AI Laws Already Exist as Tech Giants Push Congress for New Rules",
+    "event_key": "trump-ai-task-force-existing-authorities-memo-2026",
+    "ts": "2026-12-28T04:05:04.467894+00:00"
+  },
+  {
+    "title": "Anthropic Reportedly Doesn't Understand or Even Meaningfully Monitor Its Frontier AIs, and They're Running Wildly Amok",
+    "event_key": "metr-anthropic-agent-ensemble-monitoring-report-2026",
+    "ts": "2026-12-28T04:05:04.467896+00:00"
+  },
+  {
+    "title": "GMP AI in 2026: The Rulebook Started to Arrive and the First Enforcement Landed",
+    "event_key": "gmp-ai-2026-guidance-fda-warning-letter",
+    "ts": "2026-12-28T04:05:04.467898+00:00"
+  },
+  {
+    "title": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
+    "event_key": "altman-federal-ai-regulator-proposal-2026",
+    "ts": "2026-12-28T04:05:04.467900+00:00"
   }
 ]
