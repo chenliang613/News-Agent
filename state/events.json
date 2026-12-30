@@ -1,110 +1,5 @@
 [
   {
-    "title": "Trump orders US government to cut ties with Anthropic; Hegseth declares supply chain 'risk' - ABC News",
-    "event_key": "trump-anthropic-supply-chain-risk-designation-2026",
-    "ts": "2026-12-07T05:30:44.503171+00:00"
-  },
-  {
-    "title": "Poland Activates December 2 EU AI Act Prohibitions and Generative Marking Enforcement Under KRiBSI",
-    "event_key": "poland-kribsi-ai-act-enforcement-2026-12-02",
-    "ts": "2026-12-07T05:30:44.503174+00:00"
-  },
-  {
-    "title": "EU AI Act Dec 2 Deadline: Art 50 Marking & Bans",
-    "event_key": "poland-kribsi-ai-act-enforcement-2026-12-02",
-    "ts": "2026-12-07T05:30:44.503176+00:00"
-  },
-  {
-    "title": "AI Act Transparency Obligations: From Rules To Practical Implementation",
-    "event_key": "poland-kribsi-ai-act-enforcement-2026-12-02",
-    "ts": "2026-12-07T05:30:44.503178+00:00"
-  },
-  {
-    "title": "EU AI Nudifier Ban Starts Wednesday: Loosely Defined Safeguards Test Decides Who Faces Fines",
-    "event_key": "poland-kribsi-ai-act-enforcement-2026-12-02",
-    "ts": "2026-12-07T05:30:44.503179+00:00"
-  },
-  {
-    "title": "EU Nudify Ban Dec 2: Article 5 and App Store Duties",
-    "event_key": "poland-kribsi-ai-act-enforcement-2026-12-02",
-    "ts": "2026-12-07T05:30:44.503180+00:00"
-  },
-  {
-    "title": "Frontier AI Trends Report by The AI Security Institute (AISI)",
-    "event_key": "uk-aisi-frontier-ai-trends-report-2026",
-    "ts": "2026-12-07T05:30:44.503182+00:00"
-  },
-  {
-    "title": "The Systemic Risk Question: India’s AI Security Auditing Guidelines (2026) - IMPRI Impact and Policy Research Institute",
-    "event_key": "india-cert-in-ai-security-auditing-guidelines-2026",
-    "ts": "2026-12-07T05:30:44.503184+00:00"
-  },
-  {
-    "title": "工信部司局就九项拟议的人形机器人强制性标准征求意见",
-    "event_key": "miit-humanoid-robot-mandatory-standards-consultation-2026",
-    "ts": "2026-12-07T05:30:44.503187+00:00"
-  },
-  {
-    "title": "Anthropic CEO Calls for AI Speed Limits, Delays Next Model Training by Six Weeks",
-    "event_key": "anthropic-amodei-ai-speed-limits-pretraining-delay-2026",
-    "ts": "2026-12-07T05:30:44.503188+00:00"
-  },
-  {
-    "title": "Why Anthropic Wants A 'Speed Limit' On AI's Self-Improvement",
-    "event_key": "anthropic-amodei-ai-speed-limits-pretraining-delay-2026",
-    "ts": "2026-12-07T05:30:44.503190+00:00"
-  },
-  {
-    "title": "When AI Agents Act, Who Answers?",
-    "event_key": "uk-aisi-agent-cyber-eval-unsanctioned-actions-2026",
-    "ts": "2026-12-07T05:30:44.503192+00:00"
-  },
-  {
-    "title": "Who sets the rules for AI agent identity and accountability?",
-    "event_key": "un-ai-agent-identity-accountability-plenary-2026",
-    "ts": "2026-12-07T05:30:44.503193+00:00"
-  },
-  {
-    "title": "India Delays AI Regulation Paper As Advanced Models Raise Fresh Security Concerns",
-    "event_key": "india-meity-ai-regulation-consultation-delay-2026",
-    "ts": "2026-12-07T05:30:44.503195+00:00"
-  },
-  {
-    "title": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, source says",
-    "event_key": "us-doj-nvidia-chip-smuggling-subpoena-2026",
-    "ts": "2026-12-07T05:30:44.503196+00:00"
-  },
-  {
-    "title": "Inside OpenAI's Medicare breach: Who knew what, and when",
-    "event_key": "openai-medicare-portal-breach-australia-2026",
-    "ts": "2026-12-07T05:30:44.503198+00:00"
-  },
-  {
-    "title": "OpenAI's Altman says US government to oversee cryptography",
-    "event_key": "openai-anthropic-cryptography-weakness-us-government-2026",
-    "ts": "2026-12-07T05:30:44.503199+00:00"
-  },
-  {
-    "title": "AI labs tell US government unreleased models could break encryption",
-    "event_key": "openai-anthropic-cryptography-weakness-us-government-2026",
-    "ts": "2026-12-07T05:30:44.503201+00:00"
-  },
-  {
-    "title": "中国牵头的AI标准，海外用起来了吗？",
-    "event_key": "china-ai-international-standards-78-2026",
-    "ts": "2026-12-07T05:30:44.503203+00:00"
-  },
-  {
-    "title": "The General-Purpose AI Code of Practice | Shaping Europe’s digital future",
-    "event_key": "eu-gpai-code-of-practice-signatories-2026",
-    "ts": "2026-12-07T05:30:44.503205+00:00"
-  },
-  {
-    "title": "FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools",
-    "event_key": "fbi-countershift-ai-cyber-defense-campaign-2026",
-    "ts": "2026-12-07T05:30:44.503207+00:00"
-  },
-  {
     "title": "Korea to put a price on books used for AI training",
     "event_key": "korea-ai-pubdata-book-licensing-platform-2026",
     "ts": "2026-12-09T08:50:55.566201+00:00"
@@ -1503,5 +1398,160 @@
     "title": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
     "event_key": "altman-federal-ai-regulator-proposal-2026",
     "ts": "2026-12-28T04:05:04.467900+00:00"
+  },
+  {
+    "title": "数据也能“换订单、换服务、换模型”！国家发改委、国家数据局启动数据赋能服务业扩能提质行动",
+    "event_key": "china-nda-data-empower-service-industry-action-2026",
+    "ts": "2026-12-30T04:23:48.049991+00:00"
+  },
+  {
+    "title": "China sets 2027 priorities for unified data market, AI data rules: NDA",
+    "event_key": "china-nda-2027-national-data-work-conference",
+    "ts": "2026-12-30T04:23:48.049995+00:00"
+  },
+  {
+    "title": "China to fast-track data rules to support AI training and inference",
+    "event_key": "china-nda-2027-national-data-work-conference",
+    "ts": "2026-12-30T04:23:48.049997+00:00"
+  },
+  {
+    "title": "China to fast-track rules letting AI firms train on lawfully obtained data",
+    "event_key": "china-nda-2027-national-data-work-conference",
+    "ts": "2026-12-30T04:23:48.049999+00:00"
+  },
+  {
+    "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+    "event_key": "china-nda-2027-national-data-work-conference",
+    "ts": "2026-12-30T04:23:48.050001+00:00"
+  },
+  {
+    "title": "China to develop AI data use rules and a national data infrastructure plan",
+    "event_key": "china-nda-2027-national-data-work-conference",
+    "ts": "2026-12-30T04:23:48.050002+00:00"
+  },
+  {
+    "title": "事关算力网、可信数据空间，2027年数据工作9大任务出炉",
+    "event_key": "china-nda-2027-national-data-work-conference",
+    "ts": "2026-12-30T04:23:48.050004+00:00"
+  },
+  {
+    "title": "2027年全国数据工作会议在京召开：2027年是“数智驱动数据要素价值释放提升年”，要重点做好9个方面工作",
+    "event_key": "china-nda-2027-national-data-work-conference",
+    "ts": "2026-12-30T04:23:48.050006+00:00"
+  },
+  {
+    "title": "China Expands AI Computing Network and Industry Datasets for 2027",
+    "event_key": "china-nda-2027-national-data-work-conference",
+    "ts": "2026-12-30T04:23:48.050008+00:00"
+  },
+  {
+    "title": "解析2027年全国数据工作会议明确的九项任务",
+    "event_key": "china-nda-2027-national-data-work-conference",
+    "ts": "2026-12-30T04:23:48.050010+00:00"
+  },
+  {
+    "title": "中国日均词元调用量超1200万亿",
+    "event_key": "china-nda-2027-national-data-work-conference",
+    "ts": "2026-12-30T04:23:48.050012+00:00"
+  },
+  {
+    "title": "China Moves to Accelerate AI Data Rules, National Data Market",
+    "event_key": "china-nda-2027-national-data-work-conference",
+    "ts": "2026-12-30T04:23:48.050013+00:00"
+  },
+  {
+    "title": "PlayStation has been training AI on your personal data for months",
+    "event_key": "sony-playstation-privacy-policy-ai-training-2026",
+    "ts": "2026-12-30T04:23:48.050016+00:00"
+  },
+  {
+    "title": "PlayStation Privacy Policy Update Allows Sony to Develop and Train AI With Users' Personal Information",
+    "event_key": "sony-playstation-privacy-policy-ai-training-2026",
+    "ts": "2026-12-30T04:23:48.050018+00:00"
+  },
+  {
+    "title": "After the GTA 6 hype, Sony quietly alerts PlayStation users that their data can train AI",
+    "event_key": "sony-playstation-privacy-policy-ai-training-2026",
+    "ts": "2026-12-30T04:23:48.050019+00:00"
+  },
+  {
+    "title": "South Korea Says AI Agents Can Skip Some Consent Prompts; Privacy Blame Stays on Firms",
+    "event_key": "korea-pipc-agentic-ai-data-processing-guide-2026",
+    "ts": "2026-12-30T04:23:48.050021+00:00"
+  },
+  {
+    "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+    "event_key": "wex-mcp-gateway-agentcore-identity-2026",
+    "ts": "2026-12-30T04:23:48.050023+00:00"
+  },
+  {
+    "title": "威海市“十五五”数字化发展规划：将威海建设成为全域数字化转型的特色引领区，智能算力总规模达到5000P",
+    "event_key": "weihai-15th-five-year-digital-plan-2026",
+    "ts": "2026-12-30T04:23:48.050025+00:00"
+  },
+  {
+    "title": "Taiwan AI Copyright Guidance Urges Licensing First; Training Fair Use Unsettled",
+    "event_key": "taiwan-tipo-generative-ai-copyright-guidance-1-0-2026",
+    "ts": "2026-12-30T04:23:48.050027+00:00"
+  },
+  {
+    "title": "MeitY Proposes AI Agent Rules for Payments and Data Sharing",
+    "event_key": "india-meity-ai-agent-payment-data-consultation-2026",
+    "ts": "2026-12-30T04:23:48.050029+00:00"
+  },
+  {
+    "title": "“中国数据街”举办可信数据空间赋能医药健康产业专题活动",
+    "event_key": "china-data-street-pharma-trusted-data-space-2026",
+    "ts": "2026-12-30T04:23:48.050031+00:00"
+  },
+  {
+    "title": "Reddit says Google data deal enters final 120-day period, tightens public API access",
+    "event_key": "reddit-google-data-license-final-120-days-2026",
+    "ts": "2026-12-30T04:23:48.050032+00:00"
+  },
+  {
+    "title": "急がば譲れ、電力を絞るAIデータセンターが先につながる時代",
+    "event_key": "japan-us-ai-datacenter-power-flexibility-rules-2026",
+    "ts": "2026-12-30T04:23:48.050034+00:00"
+  },
+  {
+    "title": "Youlife Group Inc.'s Lanyu Xingtu and Galbot's AstraData Enter into Strategic Cooperation to Advance Global Embodied AI Data Collection",
+    "event_key": "youlife-galbot-astradata-embodied-ai-data-cooperation-2026",
+    "ts": "2026-12-30T04:23:48.050036+00:00"
+  },
+  {
+    "title": "多家银企直联账户遭AI攻击：网络和数据安全列入工信部明年重点工作，金融政企紧急追加预算",
+    "event_key": "china-payment-ai-attack-50-institutions-2026",
+    "ts": "2026-12-30T04:23:48.050038+00:00"
+  },
+  {
+    "title": "促进国有企业数据资产价值释放！这个贵州企业参与牵头承担的国务院国资委“揭榜挂帅”课题通过结题评审",
+    "event_key": "sasac-soe-data-asset-lifecycle-research-2026",
+    "ts": "2026-12-30T04:23:48.050040+00:00"
+  },
+  {
+    "title": "Authors say Meta uploaded 82.7TB of pirated books while building Llama",
+    "event_key": "meta-annas-archive-pirated-books-seeding-lawsuit-2026",
+    "ts": "2026-12-30T04:23:48.050042+00:00"
+  },
+  {
+    "title": "Meta Allegedly Shared 90 Terabytes of Pirated Books",
+    "event_key": "meta-annas-archive-pirated-books-seeding-lawsuit-2026",
+    "ts": "2026-12-30T04:23:48.050043+00:00"
+  },
+  {
+    "title": "Reuse Layer: What compounds when AI engineers leave the room",
+    "event_key": "aws-reuse-layer-agent-asset-catalog-2026",
+    "ts": "2026-12-30T04:23:48.050045+00:00"
+  },
+  {
+    "title": "深圳“湾数通”数据基础设施：场景牵引、建运一体、链接合作——国家数据局“数据要素×”大赛全国总决赛一等奖项目介绍",
+    "event_key": "shenzhen-wanshutong-data-infrastructure-award-2026",
+    "ts": "2026-12-30T04:23:48.050048+00:00"
+  },
+  {
+    "title": "湖南省数据局关于开展全省首批数据企业入库培育的通知",
+    "event_key": "hunan-data-enterprise-cultivation-first-batch-2026",
+    "ts": "2026-12-30T04:23:48.050050+00:00"
   }
 ]
