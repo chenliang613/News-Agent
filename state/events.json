@@ -1,105 +1,5 @@
 [
   {
-    "title": "Korea to put a price on books used for AI training",
-    "event_key": "korea-ai-pubdata-book-licensing-platform-2026",
-    "ts": "2026-12-09T08:50:55.566201+00:00"
-  },
-  {
-    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-    "event_key": "specter3-scientific-patent-embedding-models-2026",
-    "ts": "2026-12-09T08:50:55.566205+00:00"
-  },
-  {
-    "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
-    "event_key": "cnx-dwight-bedrock-governed-ai-2026",
-    "ts": "2026-12-09T08:50:55.566207+00:00"
-  },
-  {
-    "title": "台湾の主権AIコーパスが65億トークンに到達、規模10倍超に 鴻海やGoogleも利用申請",
-    "event_key": "taiwan-sovereign-ai-corpus-6-5b-tokens-2026",
-    "ts": "2026-12-09T08:50:55.566210+00:00"
-  },
-  {
-    "title": "湖南省行业高质量数据集建设行动方案：强调“以模引数、用数赋模”，覆盖工业制造、农业农村、文化旅游等16个领域",
-    "event_key": "hunan-industry-high-quality-dataset-plan-2026",
-    "ts": "2026-12-09T08:50:55.566212+00:00"
-  },
-  {
-    "title": "赋能用数、生态强数四大行动、14项重点任务，建设200个高精尖产业高质量数据集– 智慧城市行业分析",
-    "event_key": "beijing-high-tech-industry-data-plan-2026-2028",
-    "ts": "2026-12-09T08:50:55.566214+00:00"
-  },
-  {
-    "title": "破解具身智能“数据荒”，杭州启动具身智能领域国家数据标注先行先试",
-    "event_key": "hangzhou-embodied-ai-data-annotation-pilot-2026",
-    "ts": "2026-12-09T08:50:55.566217+00:00"
-  },
-  {
-    "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
-    "event_key": "aws-agentcore-elasticache-document-search-cache-2026",
-    "ts": "2026-12-09T08:50:55.566220+00:00"
-  },
-  {
-    "title": "北京政数局《推进数智北京创新中心高质量发展工作方案》：围绕数据创新、场景培育、评测验证、生态孵化、展示推广五大核心业务部署19项任务，打造成为国内领先、国际有影响力的数智品牌– 智慧城市行业分析",
-    "event_key": "beijing-shuzhi-innovation-center-workplan-2026",
-    "ts": "2026-12-09T08:50:55.566223+00:00"
-  },
-  {
-    "title": "How Commonwealth Bank of Australia built agentic data lineage",
-    "event_key": "cba-commdataiq-agentic-data-lineage-2026",
-    "ts": "2026-12-09T08:50:55.566225+00:00"
-  },
-  {
-    "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
-    "event_key": "nasuni-ai-activate-agentcore-mcp-ga-2026",
-    "ts": "2026-12-09T08:50:55.566227+00:00"
-  },
-  {
-    "title": "New York Times sues SpaceX over Grok copyright infringement",
-    "event_key": "nyt-sues-spacex-grok-copyright-2026",
-    "ts": "2026-12-09T08:50:55.566230+00:00"
-  },
-  {
-    "title": "The New York Times Sues Musk’s SpaceXSI, Saying Grok Copied Millions of Articles",
-    "event_key": "nyt-sues-spacex-grok-copyright-2026",
-    "ts": "2026-12-09T08:50:55.566232+00:00"
-  },
-  {
-    "title": "Linux FoundationとIPA、「Open Data Spaces Foundation」の設立に向けた覚書を締結",
-    "event_key": "linux-foundation-ipa-open-data-spaces-foundation-mou-2026",
-    "ts": "2026-12-09T08:50:55.566234+00:00"
-  },
-  {
-    "title": "国家级脑机接口数据中心在沪启动筹建",
-    "event_key": "china-bci-national-data-center-shanghai-2026",
-    "ts": "2026-12-09T08:50:55.566237+00:00"
-  },
-  {
-    "title": "Force AI firms to reveal training data, creative industries tell UK government – report",
-    "event_key": "uk-creative-industries-training-data-transparency-report-2026",
-    "ts": "2026-12-09T08:50:55.566239+00:00"
-  },
-  {
-    "title": "BlackRock 2027 Outlook Warns State Grid Rules and Cost Fights Govern AI Data Center Pace",
-    "event_key": "blackrock-2027-outlook-ai-datacenter-grid-2026",
-    "ts": "2026-12-09T08:50:55.566242+00:00"
-  },
-  {
-    "title": "Google's search data licence arrives with the data left blank",
-    "event_key": "us-v-google-search-data-license-template-2026",
-    "ts": "2026-12-09T08:50:55.566244+00:00"
-  },
-  {
-    "title": "Ministry of Statistics and Programme Implementation (MoSPI) and Data Security Council of India (DSCI) sign MoU to enable trusted data sharing for official statistics",
-    "event_key": "india-mospi-dsci-trusted-data-sharing-mou-2026",
-    "ts": "2026-12-09T08:50:55.566247+00:00"
-  },
-  {
-    "title": "贵州数智十五五规划，推进算电协同，试点算力设施碳汇补偿",
-    "event_key": "guizhou-digital-intelligence-15th-five-year-plan-2026",
-    "ts": "2026-12-09T08:50:55.566249+00:00"
-  },
-  {
     "title": "How GUESS builds shoppable looks with Amazon Bedrock",
     "event_key": "guess-bedrock-shoppable-looks-styling-assistant-2026",
     "ts": "2026-12-11T13:03:40.103861+00:00"
@@ -1553,5 +1453,105 @@
     "title": "湖南省数据局关于开展全省首批数据企业入库培育的通知",
     "event_key": "hunan-data-enterprise-cultivation-first-batch-2026",
     "ts": "2026-12-30T04:23:48.050050+00:00"
+  },
+  {
+    "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+    "event_key": "senpex-logistics-mcp-agentcore-deployment-2026",
+    "ts": "2027-01-01T04:51:11.705303+00:00"
+  },
+  {
+    "title": "Dropbox transforms product launch process with AWS Quick",
+    "event_key": "dropbox-lrcop-aws-quick-launch-readiness-2026",
+    "ts": "2027-01-01T04:51:11.705306+00:00"
+  },
+  {
+    "title": "Meesho Says 65% of Engineering Pods Are Now AI-Agent-Led",
+    "event_key": "meesho-ai-agent-led-engineering-pods-2026",
+    "ts": "2027-01-01T04:51:11.705308+00:00"
+  },
+  {
+    "title": "物理AI落地产业集群：厦门投运大型共性抛磨中心，600台机器人助力传统制造升级",
+    "event_key": "xiamen-common-grinding-center-600-robots-2026",
+    "ts": "2027-01-01T04:51:11.705309+00:00"
+  },
+  {
+    "title": "央媒看重庆｜人工智能进厂之后——璧山制造业智能化转型观察",
+    "event_key": "bishan-manufacturing-ai-transformation-2026",
+    "ts": "2027-01-01T04:51:11.705311+00:00"
+  },
+  {
+    "title": "AI cuts machine setup time at NETDA factory",
+    "event_key": "hip-nantong-ai-injection-molding-setup-2026",
+    "ts": "2027-01-01T04:51:11.705312+00:00"
+  },
+  {
+    "title": "Morgan Stanley Puts AI to Work When the Numbers Don’t Add Up",
+    "event_key": "morgan-stanley-reconciliation-agent-18000-breaks-2026",
+    "ts": "2027-01-01T04:51:11.705313+00:00"
+  },
+  {
+    "title": "Morgan Stanley Plans to Swap the Model Behind Its 18,000-Break Agent",
+    "event_key": "morgan-stanley-reconciliation-agent-18000-breaks-2026",
+    "ts": "2027-01-01T04:51:11.705315+00:00"
+  },
+  {
+    "title": "Laprophan Moves In-House AI Agents Into Daily Operations",
+    "event_key": "laprophan-inhouse-ai-agents-24-apps-2026",
+    "ts": "2027-01-01T04:51:11.705317+00:00"
+  },
+  {
+    "title": "再战商业化：医保“不加价”硬约束下，医学影像AI能否改写旧剧本？",
+    "event_key": "medical-imaging-ai-commercialization-2026",
+    "ts": "2027-01-01T04:51:11.705319+00:00"
+  },
+  {
+    "title": "支付宝助力公安政务服务智能化升级，6地实践入选创新案例",
+    "event_key": "alipay-police-government-ai-service-6-cases-2026",
+    "ts": "2027-01-01T04:51:11.705320+00:00"
+  },
+  {
+    "title": "全诊医学借AI病历书写切入医疗工作流，2025年签约合同额达4496万元",
+    "event_key": "quanzhen-medical-ai-emr-contract-4496m-2026",
+    "ts": "2027-01-01T04:51:11.705322+00:00"
+  },
+  {
+    "title": "Samsung Deploys SPICA Workplace AI Agent to DX Division",
+    "event_key": "samsung-spica-workplace-agent-dx-rollout-2026",
+    "ts": "2027-01-01T04:51:11.705323+00:00"
+  },
+  {
+    "title": "Enterprise AI Productivity in 2027: Six Customer Case Studies Reveal Cost Savings, Rework and ROI Challenges",
+    "event_key": "enterprise-ai-case-studies-att-adnoc-3m-2026",
+    "ts": "2027-01-01T04:51:11.705324+00:00"
+  },
+  {
+    "title": "这年头具身大模型的就业面，属实有点广了啊…",
+    "event_key": "zibianliang-wall-b-quanxta-q1-power-ops-2026",
+    "ts": "2027-01-01T04:51:11.705326+00:00"
+  },
+  {
+    "title": "Chinese Tech Giants Scale Back Standalone AI Agent Platforms",
+    "event_key": "china-tech-giants-agent-platform-shutdown-2026",
+    "ts": "2027-01-01T04:51:11.705327+00:00"
+  },
+  {
+    "title": "微众银行申请创新应用：将AI大模型用于贷后外呼",
+    "event_key": "weizhong-bank-ai-collection-call-innovation-2026",
+    "ts": "2027-01-01T04:51:11.705329+00:00"
+  },
+  {
+    "title": "AI预警烧伤脓毒症风险 广州医院发布专科模型",
+    "event_key": "guangzhou-redcross-burn-sepsis-model-2026",
+    "ts": "2027-01-01T04:51:11.705331+00:00"
+  },
+  {
+    "title": "Idemia uses AI agents to modernize state identity systems",
+    "event_key": "idemia-aws-kiro-legacy-identity-migration-2026",
+    "ts": "2027-01-01T04:51:11.705333+00:00"
+  },
+  {
+    "title": "Top Chain Brands with Thousands of Stores Speed Up AI Transformation: Luckin Coffee & Guming Launch AI-Related Job Openings",
+    "event_key": "luckin-guming-ai-talent-agent-transformation-2026",
+    "ts": "2027-01-01T04:51:11.705335+00:00"
   }
 ]
